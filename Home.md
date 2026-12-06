@@ -1,5 +1,3 @@
-Welcome to the **Geartowns** wiki.
-
 Geartowns is a very accurate, cross-platform emulator of the Fujitsu FM Towns, a Japanese computer sold from 1989 to 1995, and of its game console, the FM Towns Marty. It runs on Windows, macOS, Linux and BSD, and as a [RetroArch core](Libretro-Core) on many more platforms. It also has a full [debugger](Debugger), and an [MCP server](MCP-Server-and-Agent-Skills) that lets AI agents debug FM Towns software.
 
 <img src="https://github.com/user-attachments/assets/f785ec53-4d6b-4135-890b-4c9abbd8e61d" />
