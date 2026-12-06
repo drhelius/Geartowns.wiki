@@ -69,7 +69,7 @@ The **IC Memory Card (restart)** core option chooses **Off**, **Per Game** or **
 
 The core keeps its working files in RetroArch's save directory:
 
-- Floppy and hard disk working copies, and save disks.
+- Floppy and hard disk working copies, save disks, and the `.mark` files of the hard disks.
 - IC memory cards.
 - CMOS files, one for each model, such as `hr.geartowns.cmos`. The CMOS is the battery-backed memory that keeps the machine's settings. With the **CMOS (restart)** core option on **Per Game**, each game keeps its own CMOS in its `.srm` file instead.
 - Key files: one `.keys` file for each game, and `geartowns.keys` for all games.
@@ -79,7 +79,7 @@ The core keeps its working files in RetroArch's save directory:
 RetroArch's save states, rewind and run-ahead work with the core.
 
 - States remember which floppy disks were inserted, and put them back from the Disc Control list. They don't hold the contents of the floppies, so writes made after the state was saved stay.
-- Hard disk and IC card writes made after a state are undone when it loads, as in the desktop app. The core warns when it can't undo them.
+- Hard disk and IC card writes made after a state are undone when it loads, as in the desktop app. The core warns when it can't undo them. A state saved at the end of a session loads without a hard disk warning the next time the content loads, as long as the disk image wasn't changed. When RetroArch can't report the modification time of a file, the core checks only its size.
 - States of the desktop app don't load in the core.
 
 See [Save States, Rewind and Run-Ahead](Save-States-Rewind-and-Run-Ahead).

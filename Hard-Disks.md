@@ -42,13 +42,15 @@ Geartowns saves the changes to the image a few seconds after the machine stops w
 
 When you load a state, Geartowns undoes the disk writes made since that state was saved. It keeps a history of about the last 32 MB of writes for each disk to do this. If the history doesn't reach back far enough, the state still loads, and Geartowns warns you that the disk changed.
 
+The write history starts over each time a disk is attached. To bridge two sessions, Geartowns saves the pending writes when you close it or detach a disk, and records the final write position in a small `.mark` file in the `Save Files` folder. A state saved at that position, at the end of a session, then loads without a warning after you attach the same disk again. Geartowns checks that the disk image still has the same size and modification time, so a disk changed in between gets the warning.
+
 ## New Blank Disks
 
 To create a new disk, open **Drives → Hard Disks**, choose an ID and use **New Blank Disk...**. The sizes are 40, 100, 127, 250 and 500 MB, or a custom size.
 
 A disk is divided into **partitions**, sections that Towns OS uses as separate drives. The **Formatted** option, checked by default, decides how the new disk starts:
 
-- **Formatted** checked: the disk is partitioned and formatted the way Towns OS does it. It gets empty partitions of up to 127 MB each, up to ten. It holds no operating system. Use it to install games, or MS-DOS.
+- **Formatted** checked: the disk is partitioned and formatted the way Towns OS does it. It gets empty partitions of up to 127 MB each, up to ten. It holds no operating system, so it can't start the machine on its own. Use it to install games, or MS-DOS.
 - **Formatted** unchecked: the disk is completely empty. Use it to install Towns OS with its own tools.
 
 ## Installing Games

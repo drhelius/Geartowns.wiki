@@ -43,6 +43,7 @@ The **Save Files** folder holds the files Geartowns creates while you play:
 - **Floppy working copies**: the changes to your floppy disks, as `d77` files named like `Game.1A2B3C4D.geartowns.d77`. An image with several disks can add a disk number before `.geartowns.d77`. See [Floppy Disks](Floppy-Disks#saving-disk-changes).
 - **Hard disk working copies**: the raw copy Geartowns makes of a `chd` hard disk at its first write, named like `Disk.1A2B3C4D.geartowns.hdd`. See [Hard Disks](Hard-Disks#image-formats).
 - **CMOS files**: one for each model, such as `hr.geartowns.cmos`. See [CMOS](#cmos).
+- **Hard disk marks**: a small `.mark` file for each hard disk, which records its final write position when it closes. A state saved at that position can load at the next launch without a hard disk warning. See [Hard Disks](Hard-Disks#disk-writes-and-save-states).
 - **Key files**: the keyboard mapper's changes, one `.keys` file for each game and `FM Towns.keys` for all games. See [Keyboard Mapper](Keyboard-Mapper#key-files).
 
 IC memory cards aren't copied. The `icm` file you insert is the card itself.
@@ -63,7 +64,7 @@ IC memory cards aren't copied. The `icm` file you insert is the card itself.
 - **Same as Disk** puts working copies and key files next to the image they belong to.
 - **Custom Location** uses a folder you choose.
 
-With **Same as Disk**, the CMOS files and `FM Towns.keys` stay in the Geartowns folder, because they don't belong to one disk.
+With **Same as Disk**, the CMOS files, the hard disk marks and `FM Towns.keys` stay in the Geartowns folder.
 
 ## CMOS
 
@@ -98,6 +99,6 @@ It doesn't touch the settings of each game in `games.ini`, the key files or the 
 The RetroArch core keeps its files in RetroArch's directories:
 
 - The firmware, the MT-32 ROMs and the sound banks go in the `geartowns` folder of the system directory. See [Firmware](Firmware#retroarch) for the other places it searches.
-- Working copies, CMOS files, IC memory cards and key files go in the save directory. With the **CMOS** core option on **Per Game**, the CMOS of each game is kept in its `.srm` save file instead.
+- Working copies, hard disk marks, CMOS files, IC memory cards and key files go in the save directory. With the **CMOS** core option on **Per Game**, the CMOS of each game is kept in its `.srm` save file instead.
 
 See [Libretro Core](Libretro-Core#files).

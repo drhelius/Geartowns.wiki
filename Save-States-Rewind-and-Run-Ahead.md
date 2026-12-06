@@ -25,6 +25,8 @@ A state holds the CPU, the memory, the CMOS, the state of the chips of the machi
 
 It doesn't hold the data of hard disks and IC memory cards, because they can be very large. Instead, when you load a state, Geartowns undoes the writes made to them since the state was saved, using a history of about the last 32 MB of writes to each one. If the history doesn't reach back far enough, the state still loads, and Geartowns warns you that the disk or the card changed.
 
+A state saved at the end of a session also loads without a hard disk warning at the next launch, as long as the disk image wasn't changed in between. The IC memory card is checked on its own. See [Hard Disks](Hard-Disks#disk-writes-and-save-states).
+
 A floppy disk that a state brings back, and that no file of yours matches, shows as *Saved-state image*. See [Floppy Disks](Floppy-Disks#save-states).
 
 ### When a State Can Load

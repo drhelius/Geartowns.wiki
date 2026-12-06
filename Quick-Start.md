@@ -29,7 +29,7 @@ The first time, the machine is still off after you choose the firmware. Insert t
 
 From then on, Geartowns powers on the machine when it starts, and the machine waits for a disc. When you insert one, it boots it. If another game was already running, or the disc doesn't start, use **Geartowns → Reset**, or `Ctrl+Shift+R`.
 
-You don't need to choose a model. With the machine settings on **Auto**, the default, Geartowns uses the recommendations of its [Game Database](Game-Database) for the games it knows. For other games, it uses the first FM Towns model, which runs most software.
+You don't need to choose a model. With the machine settings on **Auto**, the default, Geartowns uses the recommendations of its [Game Database](Game-Database) for the games it knows. For other games, it usually uses the first FM Towns model, which runs most software.
 
 Some CD-ROM games need their floppy disk to start, and Geartowns tells you when it knows one of them. Insert the floppy with **Drives → Floppies → Drive 1 → Insert...**, then reset. See [Floppy Disks](Floppy-Disks#games-that-need-a-floppy-disk).
 

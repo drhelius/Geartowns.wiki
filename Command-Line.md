@@ -38,7 +38,7 @@ These options set the machine for this run only. They win over the saved and per
 |---|---|
 | `--model MODEL` | `auto`, `model1_2`, `1f_2f`, `10f_20f`, `cx`, `ux`, `ug`, `hg`, `hr`, `ur`, `me`, `ma`, `mx`, `mf_fresh`, `ea`, `fresh_e`, `hc`, `fresh_fs`, `marty` |
 | `--cpu-mhz MHZ` | `auto`, `16`, `20`, `25`, `33`, `40`, `50`, `66`, `100` |
-| `--ram MB` | `auto`, or a size in MB. Run `geartowns --help` for the list. Geartowns uses the next size the model has |
+| `--ram MB` | `auto`, or one of these sizes in MB: `1`, `2`, `3`, `4`, `5`, `6`, `7`, `8`, `10`, `12`, `14`, `16`, `18`, `20`, `22`, `24`, `26`, `28`, `30`, `32`, `34`, `36`, `38`, `40`, `42`, `44`, `46`, `48`, `50`, `52`, `54`, `56`, `60`, `64`, `66`, `68`, `70`, `72`, `76`, `80`, `84`, `88`, `96`, `100`, `104`. If the model doesn't have that size, Geartowns uses its next larger size, or its largest |
 | `--fpu FPU` | `auto`, `none`, `80387`. `80387` fits the optional FPU of the model, which is a 487SX on the 486 models |
 | `--speed-mode MODE` | `auto`, `compatible`, `high` |
 | `--midi-card CARD` | `auto`, `none`, `fitted` |

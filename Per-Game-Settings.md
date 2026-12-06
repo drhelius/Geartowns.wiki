@@ -65,4 +65,4 @@ Disks given with `--cd`, `--fd1`, `--fd2`, `--hd0` to `--hd6` and `--card` stay 
 
 **Keep with This Game** ties a disk to one game. **Remember Drives** restores the last drives whatever the game.
 
-Disks given on the command line win for their drive. Physical CD-ROM discs are never remembered.
+Disks given with `--cd`, `--fd1`, `--fd2`, `--hd0` to `--hd6` and `--card` win for their drive, and they aren't remembered: the drive keeps the disk it remembered before. Physical CD-ROM discs are never remembered.

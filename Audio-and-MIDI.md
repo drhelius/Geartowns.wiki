@@ -28,7 +28,7 @@ Fewer buffers reduce the audio latency, the delay between the game and what you 
 
 ## MIDI Music
 
-MIDI is a standard way to send music as notes instead of sound. A synth turns the notes into sound. A few FM Towns games and music programs play their music through a MIDI card, on a Roland MT-32 or on a General MIDI module.
+MIDI is a standard way to send music as notes instead of sound. A synth turns the notes into sound. A few FM Towns games and music programs play their music through a MIDI card, on a Roland MT-32 or on a General MIDI module, such as a Roland GS module.
 
 ### The MIDI Card
 

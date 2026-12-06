@@ -1,4 +1,4 @@
-Every FM Towns model has a slot for an IC memory card. It is a card with battery-backed memory, used to carry data between machines or to boot the computer. Towns OS uses the card as a disk drive.
+Every FM Towns model has a slot for an IC memory card. It is a card with battery-backed static RAM (SRAM), used to carry data between machines or to boot the computer. Towns OS uses the card as a disk drive.
 
 ## Card Images
 

@@ -45,7 +45,7 @@ Your changes can apply to one game or to all of them. **This Game** and **All Ga
 - **This Game**: the changes apply only to the game you are running. The mapper opens on this side.
 - **All Games**: the changes apply to every game. Use it to fix things about your own keyboard. When a game has its own change for the same key, the game's change wins.
 
-When there is no game to save changes for, the mapper opens on **All Games**.
+When there is no game to save changes for, only **All Games** is available.
 
 **Reset All**, clicked twice, drops every change on the side that is shown.
 
@@ -61,7 +61,7 @@ Both hotkeys can be changed in **Emulator → Hotkeys**. The mapper can also hav
 
 Geartowns writes your changes to small text files when the mapper closes:
 
-- A game's changes go to a `.keys` file named after the game. The name comes from the image of the CD, floppy disk or hard disk the game started from. Changing discs from a playlist keeps the game's file.
+- A game's changes go to a `.keys` file named after the game. The name comes from the image of the CD, floppy disk or hard disk the game started from. Changing discs from a playlist keeps the game's file. So does a disc inserted on its own while the game runs, unless it has settings of its own or the game database knows it.
 - **All Games** changes go to `FM Towns.keys` in the desktop app and to `geartowns.keys` in RetroArch.
 
 In the desktop app, both are in the `Save Files` folder. See [Files and Folders](Files-and-Folders#the-save-files-folder). In RetroArch, they are in the save directory.
