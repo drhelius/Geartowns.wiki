@@ -34,7 +34,7 @@ The **Prefers 16-bit PCM sound** note means that Auto picks the first model with
 
 <!-- BEGIN GENERATED: do not edit by hand, run gen_game_database.py -->
 
-The database recognizes **267** distinct CD-ROM titles and **21** distinct floppy disks. Several images with the same title and settings share one row.
+The database recognizes **268** distinct CD-ROM titles and **21** distinct floppy disks. Several images with the same title and settings share one row.
 
 ## Machine Settings
 
@@ -60,6 +60,7 @@ These CD-ROMs get these settings when the settings of **Emulator → Machine** a
 | Fouge Vol. 2 - Masuo per Masuo - Ikeda Masuo Hanga-shuu (Rerelease) | Model 1/2 | 6 MB |  |  |
 | Fujitsu Journal Special Edition By CD-ROM | Model 1/2 | 4 MB |  |  |
 | Gadget - Invention, Travel, & Adventure | HR | 8 MB | 20 MHz | Needs a 486 CPU |
+| Game Nihonshi - Kakumeiji Oda Nobunaga | HR | 4 MB | 20 MHz | Needs a 486 CPU |
 | Game Nihonshi - Tenkabito Hideyoshi to Ieyasu | HR | 4 MB | 20 MHz | Needs a 486 CPU |
 | Golf Links 386 Pro | Model 1/2 | 4 MB |  |  |
 | Half Moon ni Kawaru made - Ramiyaryou no Nijiiro Tamatebako | Model 1/2 | 4 MB |  |  |
@@ -257,6 +258,7 @@ These CD-ROMs came with a floppy disk. When the floppy drives are empty, Geartow
 | Fujitsu Habitat V2.1 L13A | Needs its floppy disk |
 | G5 | Needs its floppy disk |
 | G5 (Rev A) | Needs its floppy disk |
+| Game Nihonshi - Kakumeiji Oda Nobunaga | Needs its floppy disk |
 | Game Nihonshi - Tenkabito Hideyoshi to Ieyasu | Needs its floppy disk |
 | Ginga Eiyuu Densetsu III SP | Needs its floppy disk |
 | Gou II - Towns Special | Needs its floppy disk |
