@@ -85,6 +85,41 @@ You choose the disk type:
 
 With **Formatted** checked, the disk is an empty data disk, ready to use. An unformatted disk must be formatted by Towns OS or by the game, and it can only be saved as `d77`.
 
+## Copying Files to a Disk
+
+Geartowns can copy files from your computer to a floppy disk. Use it to move your own files into the machine, or to make a user disk that a game asks for.
+
+The menu of each drive has two options for this:
+
+- **New Disk From Folder...** creates a disk with the files of a folder and inserts it. Subfolders are copied too. You choose the folder, then the disk type, then where to save the image. The disk is always formatted.
+- **Add Files to Disk...** copies the files you choose to the main folder of the disk in the drive. The disk must be a formatted data disk, and it can't be write protected.
+
+Added files are saved like any other change to the disk. See [Saving Disk Changes](#saving-disk-changes). The machine sees a new disk in the drive, as if you had taken the disk out and put it back. A program that was using the disk reads it again.
+
+These options are only in the desktop app.
+
+### File Names
+
+DOS on the FM Towns uses short names. A name has up to eight characters, then a dot and up to three more, such as `README.TXT`.
+
+A name that already fits is kept, in capitals. Other names are shortened and get a number, such as `MYLONG~1.TXT`. Spaces are removed, and characters that DOS names can't hold become `_`. Japanese characters become `_` too. A notice tells you how many names were changed.
+
+When a file you add has the same name as a file on the disk, it replaces that file. A file whose name had to be shortened never replaces anything. It gets the next free number instead.
+
+### What Isn't Copied
+
+Geartowns skips files whose names start with a dot, system files such as `Thumbs.db` and `desktop.ini`, and links to other folders.
+
+DOS can't reach a folder whose path is longer than 63 characters. Such a folder is left out, with everything in it. Items that can't be listed are left out too. A notice tells you how many items were left out.
+
+If a file can't be read while it's copied, nothing is written. Geartowns shows which file it couldn't read.
+
+### When the Files Don't Fit
+
+Nothing is written unless everything fits. If the files need more space than the disk has free, Geartowns says how much they need and leaves the disk as it was.
+
+The main folder of a disk has a fixed number of entries, and the disk label uses one of them. A 2HD 1.23 MB disk has 192, a 2DD disk 112 and a 2HD 1.44 MB disk 224. Subfolders have no such limit, so put large groups of files in a folder.
+
 ## Save States
 
 Desktop save states include the contents of the floppy disks. Loading a state puts back the disks it had.

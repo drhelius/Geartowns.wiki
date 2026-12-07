@@ -50,6 +50,8 @@ Check that **Write Protected** is off for the drive. If **Drives â†’ Floppies â†
 
 Insert the disk in drive 1, unless the game asks for another drive. Some games need a save disk or a user disk, which you can create with **New Blank Disk...**. See [Floppy Disks](Floppy-Disks#new-blank-disks).
 
+Some games look for a file on their user disk, often a file that comes on the game's CD. Copy that file to a disk with **Add Files to Disk...**, or put it in a folder and use **New Disk From Folder...**. See [Copying Files to a Disk](Floppy-Disks#copying-files-to-a-disk).
+
 Some original floppies are copy protected, and the game checks the protection. A raw image such as `hdm` loses it. Use an image that keeps it, such as an HxC `mfm` image.
 
 ### Some games show garbage at the edge of the picture
