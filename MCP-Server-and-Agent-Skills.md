@@ -57,11 +57,13 @@ On macOS, the path is `/Applications/Geartowns.app/Contents/MacOS/geartowns`.
 The server talks to the agent in one of two ways:
 
 - **STDIO**, the recommended one: the agent starts Geartowns and talks to it through its standard input and output. Use `--mcp-stdio`.
-- **HTTP**: Geartowns runs on its own, and the agent connects to it at `http://127.0.0.1:7777/mcp`. Use `--mcp-http`. In a running app, turn on **Debug → Enable**, then use **Debug → MCP Server → Start HTTP Server**. To listen on an address other than the local one, the server needs a token. See the [MCP readme](https://github.com/drhelius/Geartowns/blob/main/MCP_README.md).
+- **HTTP**: Geartowns runs on its own, and the agent connects to it at `http://127.0.0.1:7777/mcp`. Use `--mcp-http`, or use **Debug → MCP Server → Start HTTP Server** in a running app. To listen on an address other than the local one, the server needs a token. See the [MCP readme](https://github.com/drhelius/Geartowns/blob/main/MCP_README.md).
 
 Add `--headless` together with `--mcp-stdio` or `--mcp-http` to run without a window, for example on a server. See [Command Line](Command-Line#other-options).
 
-While the server runs, the debugger is enabled, and **Pause When Inactive** doesn't pause the game when the window loses focus.
+Starting the server keeps the saved **Debug → Enable** setting, so an agent can play a game in the normal window. The debugger opens when the agent needs it, for example to pause, step or set a breakpoint. It then stays on, also the next time you open Geartowns, until you turn it off.
+
+While the server runs, **Pause When Inactive** doesn't pause the game when the window loses focus.
 
 ## Agent Skills
 
