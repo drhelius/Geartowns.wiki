@@ -72,7 +72,9 @@ Check **Input → Keyboard → Layout**. **Host Layout** types what your keys sh
 
 ### A program needs keys that Geartowns uses as hotkeys
 
-Turn on **Game Focus** with `Ctrl+F10` (`Cmd+F10` on macOS), or with **Input → Game Focus**. It turns off every hotkey except a few. See [Keyboard](Keyboard#game-focus).
+Turn on **Game Focus** with `Ctrl+F10` (`Cmd+F10` on macOS), or with **Input → Game Focus**. If the program needs one of the [hotkeys that stay active](Keyboard#game-focus), change it in **Emulator → Hotkeys**.
+
+If a key works on its own but fails while you hold `Ctrl`, check for [system keyboard shortcuts](Keyboard#system-keyboard-shortcuts).
 
 ### The menu cursor doesn't move, or moves the wrong way
 

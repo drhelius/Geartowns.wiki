@@ -17,7 +17,7 @@ Geartowns records the game's picture and its sound mix to an AVI file. MIDI musi
 
 **Geartowns → Video Recording** has these items:
 
-- **Start Recording** starts a recording with an automatic name. The hotkey is `Ctrl+Shift+V`, and pressing it again stops the recording.
+- **Start Recording** starts a recording with an automatic name. The hotkey is `Ctrl+Shift+C` (`Cmd+Shift+C` on macOS), and pressing it again stops the recording.
 - **Start Recording As...** asks for a file name first.
 - **Stop Recording** ends the recording.
 

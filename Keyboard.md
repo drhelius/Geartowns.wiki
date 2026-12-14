@@ -30,7 +30,8 @@ These are the defaults:
 | `Ctrl+Shift+L` | Load state |
 | `Ctrl+1` to `Ctrl+5` | Select save state slot 1 to 5 |
 | `Ctrl+Shift+X` | Screenshot |
-| `Ctrl+Shift+V` | Start and stop video recording |
+| `Ctrl+Shift+V` | Paste as Keystrokes |
+| `Ctrl+Shift+C` | Start and stop video recording |
 | `Ctrl+Shift+U` | Mute all audio |
 
 You can change every hotkey in **Emulator → Hotkeys**. Click the button next to an action and press the new combination. It must include `Ctrl`, `Alt` or the system key, which is `Cmd` on macOS and `Win` or `Super` on other systems. It can include `Shift` too. If another hotkey already uses that combination, the other one is cleared. Click the **X** next to an action to leave it without a hotkey. **Reset to Defaults** brings back the table above.
@@ -53,6 +54,18 @@ Turn it on with `Ctrl+F10` or with **Input → Game Focus**, while the machine i
 Press `Ctrl+F10` again to leave Game Focus. In fullscreen, if a port has a mouse, you go back to the captured mouse described in [Controllers and Mouse](Controllers-and-Mouse#capture-mouse).
 
 Switching to another window, opening a menu or the Keyboard Mapper, and leaving fullscreen also turn Game Focus off.
+
+### System Keyboard Shortcuts
+
+Your operating system can intercept a key combination before it reaches Geartowns, even with Game Focus on. For example, if you hold `Ctrl` to fire and press an arrow key to move, macOS may switch desktops instead.
+
+On macOS, open **System Settings → Keyboard → Keyboard Shortcuts** and check these categories.
+
+- **Keyboard** for `Ctrl+F1` and other function key shortcuts.
+- **Mission Control** for `Ctrl` with the arrow keys.
+- **Input Sources** for `Ctrl+Space`.
+
+Disable or reassign any shortcut that conflicts with the game.
 
 ## Keys Used by the Gamepads
 
@@ -118,7 +131,7 @@ A few Towns keys have no default host key at all, such as 実行, 取消 and the
 
 ## Paste as Keystrokes
 
-**Input → Keyboard → Paste as Keystrokes** types the text in your clipboard on the FM Towns keyboard, one key at a time. It is handy for long commands or file names.
+**Input → Keyboard → Paste as Keystrokes** (`Ctrl+Shift+V`, or `Cmd+Shift+V` on macOS) types the text in your clipboard on the FM Towns keyboard, one key at a time. It is handy for long commands or file names.
 
 - It types letters, digits, spaces, tabs, line breaks and the symbols on the Towns keyboard.
 - Kana, kanji and other characters the keyboard can't type are skipped, and a notification tells you how many.
