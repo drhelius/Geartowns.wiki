@@ -20,6 +20,7 @@ A setting you change for a game wins over the [Game Database](Game-Database). A 
 
 - **Emulator → Machine**: Model, CPU Speed, Main RAM, FPU, Speed Mode and MIDI Card. See [Machine Settings](Machine-Settings).
 - **Input → FM Towns Ports**: the device in each port and its Keyboard Mode. See [Controllers and Mouse](Controllers-and-Mouse).
+- **Input → Host Gamepads** saves **Use As**, **Key Mapping**, **Move Mouse With**, **Speed** and **Dead Zone** for each gamepad. See [Using a Gamepad as a Keyboard and Mouse](Controllers-and-Mouse#using-a-gamepad-as-a-keyboard-and-mouse).
 - **Drives → CD-ROM → Read Speed**. See [CD-ROM](CD-ROM#read-speed).
 - **Drives → Hard Disks → Fast Disk Timing**. See [Hard Disks](Hard-Disks#fast-disk-timing).
 - **Audio → MIDI Out → Game Music**. See [Audio and MIDI](Audio-and-MIDI#game-music).
@@ -38,7 +39,7 @@ When a kept hard disk goes in while the machine is on, the machine resets, becau
 
 ## Forgetting a Game's Changes
 
-**Emulator → Machine → Forget This Game's Changes** removes every change of the loaded game, and the list of disks kept with it. The game goes back to the general settings and the game database. The disks in the drives stay where they are, and the game's key map is kept.
+**Emulator → Machine → Forget This Game's Changes** removes every change of the loaded game, and the list of disks kept with it. The game goes back to the general settings and the game database. This also clears the game's host gamepad bindings. The disks stay in their drives, and the Keyboard Mapper keeps the game's separate `.keys` file.
 
 ## How Games Are Recognized
 

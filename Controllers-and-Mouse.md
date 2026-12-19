@@ -32,13 +32,14 @@ Games read the ports expecting a certain device. If the wrong one is plugged in,
 
 ## Playing With a Gamepad
 
-Two things work together here. **Input → FM Towns Ports** decides which device the game sees in each port. **Input → Host Gamepads** decides which of your gamepads drives each port.
+Two things work together here. **Input → FM Towns Ports** decides which device the game sees in each port. **Input → Host Gamepads** assigns your gamepads and chooses what each one controls.
 
 Gamepads connected to your computer are assigned to the ports on their own, the first one to port 1 and the second to port 2. A notification tells you when a gamepad connects or disconnects.
 
 **Input → Host Gamepads → Port 1** and **Port 2** set up each gamepad:
 
-- **Device** chooses which of your gamepads drives that port.
+- **Device** chooses which of your gamepads to use.
+- **Use As** starts on **Gamepad**, which controls the device in the matching FM Towns port. Choose [Keyboard and Mouse](#using-a-gamepad-as-a-keyboard-and-mouse) to send keystrokes and mouse input instead.
 - **Directional Controls** chooses **D-pad**, **Left Analog Stick**, or **D-pad + Left Analog Stick**. The default is the D-pad.
 - **Button Configuration** binds the FM Towns buttons to your gamepad's buttons. Click a button, then press the gamepad button you want. The analog triggers can be bound too.
 - **Shortcut Configuration** binds Geartowns actions to gamepad buttons. See [Gamepad Shortcuts](#gamepad-shortcuts).
@@ -63,7 +64,51 @@ The defaults below name the buttons by their position, with the Xbox label in pa
 | Z | Right shoulder |
 | Zoom, on a Marty Gamepad | Right shoulder |
 
-### Controller Database
+## Using a Gamepad as a Keyboard and Mouse
+
+In the desktop app, open **Input → Host Gamepads → Port 1** or **Port 2** and set **Use As** to **Keyboard and Mouse**. Both gamepads can use this mode, each with its own bindings.
+
+The left stick now moves the pointer, and the bottom and right face buttons click. The gamepad uses the first port set to **Mouse** in **Input → FM Towns Ports**. For example, the gamepad assigned to port 1 can move the mouse in port 2. If neither port has a mouse, the keyboard bindings still work.
+
+### Default Bindings
+
+| Gamepad control | FM Towns action |
+|---|---|
+| Left stick | Move the mouse |
+| Bottom face button (A) | Left click |
+| Right face button (B) | Right click |
+| Left face button (X) | `Space` |
+| Top face button (Y) | `Ctrl` |
+| D-pad | Arrow keys |
+| Left shoulder (L1) | `Alt` |
+| Right shoulder (R1) | `Shift` |
+| Back | `Esc` |
+| Start | `Return` |
+
+The triggers, stick buttons and right stick start unassigned.
+
+### Changing the Bindings
+
+Open **Key Mapping** in the same gamepad menu. Click the binding beside a button or direction, then press a key on your keyboard, choose an FM Towns key from the list, or select **Left Click** or **Right Click**. The list includes keys such as **Execute** that may be missing from your keyboard.
+
+The [Keyboard Mapper](Keyboard-Mapper) applies to gamepad keys too. For example, if you remap the space bar to `Return`, the gamepad button assigned to `Space` also sends `Return`.
+
+Click **X** beside a binding to clear it. **Reset to Defaults** restores the general bindings for this gamepad when a game is loaded. With nothing loaded, it restores the table above. It leaves the mouse settings alone.
+
+### Moving the Pointer
+
+In the gamepad's **Mouse** menu, **Move Mouse With** offers **Left Stick**, **Right Stick**, **D-Pad** and **Off**. The selected directions show **Mouse** in **Key Mapping**. Their bindings become available again when you switch to another control. **Off** leaves the click buttons working.
+
+- **Speed** sets the maximum speed from 1 to 15. The default is 5. Move the stick a little for fine adjustments, or hold the D-pad to accelerate.
+- **Dead Zone** sets how far the stick must move before the pointer starts moving. It ranges from 0% to 50% and defaults to 15%. Raise it if the pointer drifts.
+
+### Sharing One Gamepad
+
+To use one controller for both a Towns gamepad and a mouse, turn on **Input → Allow Shared Gamepads** and select the same **Device** for both ports. Leave port 1 on **Gamepad**. Set port 2 to **Keyboard and Mouse**, choose **Right Stick** for pointer movement and assign the triggers to the two clicks. Clear any key or click bindings that overlap with the gamepad controls you use in port 1.
+
+Changes to **Use As**, **Key Mapping** and the gamepad's **Mouse** settings apply to the loaded game. With nothing loaded, they set the defaults for all games. See [Per-Game Settings](Per-Game-Settings).
+
+## Controller Database
 
 Geartowns recognizes most gamepads on its own. The `gamecontrollerdb.txt` file that comes with the app adds mappings for many more. It is a community database of gamepad mappings. If your gamepad isn't recognized, you can add its mapping to that file. On macOS, the file is inside the app bundle, in `Geartowns.app/Contents/Resources`.
 
