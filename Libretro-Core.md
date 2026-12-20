@@ -35,6 +35,8 @@ Game.hdd
 
 At startup, the first CD-ROM and the first floppy disk of the list go into their drives, and the hard disks are attached. A `#SAVEDISK:` line adds a blank save disk to the list. See [Floppy Disks](#floppy-disks).
 
+An `m3u` line can also name a [folder](CD-ROM#folders) on your computer. For example, put `Transfer|My files` after the boot disc to add the `Transfer` folder next to the playlist. Select **My files** in **Disc Control** to insert it as a read-only data CD. Eject and reinsert it after changing the files.
+
 The core can also start with no content. The firmware then waits for a boot disk. Add a CD-ROM or floppy image with **Disc Control → Load New Disc**, and insert it.
 
 ## Changing Discs and Floppies

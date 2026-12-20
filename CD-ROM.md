@@ -1,4 +1,4 @@
-Every FM Towns has a CD-ROM drive, and most of its software came on CD-ROM. Geartowns reads disc images, and on Windows, macOS and Linux it can also read real discs from your computer's drive.
+Every FM Towns has a CD-ROM drive, and most of its software came on CD-ROM. Geartowns reads disc images and folders. On Windows, macOS and Linux, it can also read real discs from your computer's drive.
 
 ## Image Formats
 
@@ -26,7 +26,8 @@ WAV tracks must be uncompressed PCM. WAV and FLAC tracks must be 44100 Hz, 16-bi
 Use one of these:
 
 - **Drives → CD-ROM → Insert Image...**, or `Ctrl+Shift+O`.
-- Drag and drop the image on the window.
+- **Drives → CD-ROM → Insert Folder...** for a [folder on your computer](#folders).
+- Drag and drop the image or folder on the window.
 - **Drives → CD-ROM → Recent**, which lists the last 10 discs and playlists.
 - The [command line](Command-Line).
 
@@ -40,6 +41,18 @@ With the normal boot order, the FM Towns boots from a bootable CD before floppy 
 
 Some discs aren't bootable and need a floppy disk to start. See [Floppy Disks](Floppy-Disks#games-that-need-a-floppy-disk).
 
+## Folders
+
+To copy files into Towns OS, choose **Drives → CD-ROM → Insert Folder...** and select the folder on your computer. Geartowns presents the folder and its subfolders as a read-only ISO 9660 data CD. It reads the files directly, without creating an image on your computer. The disc has no boot sector or audio tracks.
+
+Boot from a floppy or hard disk with a CD-ROM driver, or insert the folder after Towns OS starts. If your CD-ROM drive is `Q:`, use `DIR Q:` to list the files and `COPY Q:\README.TXT A:\` to copy a file to a floppy. Eject a physical disc before inserting a folder.
+
+The folder name supplies the volume label. File names use uppercase letters, digits and underscores, with up to eight characters and a three-character extension. Geartowns shortens longer names and adds a number to keep names distinct. For example, `My Long File Name.txt` becomes `MYLONG_1.TXT`. Non-ASCII characters, including Japanese characters, become underscores.
+
+The disc can hold about 878 MiB, including directories and padding. If it is too large, select a smaller folder. Geartowns skips links, names beginning with a dot and system files such as `desktop.ini`. It warns when it leaves out entries that exceed the eight directory levels, including the root, or other disc limits.
+
+Eject and reinsert the folder after changing its contents. Geartowns builds the directory listing at insertion and reads file data as needed unless **Preload CD-ROM in RAM** is on. Editing a file while the disc is inserted can leave a mix of old and new data. Changes to file names, sizes or timestamps can make Geartowns recognize a different disc and refuse an earlier save state.
+
 ## Multi-Disc Games
 
 An `m3u` playlist is a text file that lists the discs of a game, one per line. A path can be absolute, or relative to the folder of the playlist. Lines that start with `#` are comments.
@@ -51,7 +64,7 @@ Game (Disc 2).cue
 
 Load the playlist instead of the first disc. Then use **Drives → CD-ROM → Disc in Playlist** to change discs when the game asks.
 
-A playlist can also list floppy disk images. When the playlist loads, the first ones go into the floppy drives.
+A playlist can also list folders as data CDs and include floppy disk images. When the playlist loads, the first ones go into the floppy drives.
 
 Every disc of a playlist shares the settings of the first one. See [Per-Game Settings](Per-Game-Settings#multi-disc-games).
 

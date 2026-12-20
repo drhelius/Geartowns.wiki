@@ -6,8 +6,9 @@ Geartowns can load media and set up the machine from the command line. This is h
 geartowns [options] [media_file] [symbol_file]
 ```
 
-- **`media_file`** is any image Geartowns can load. Geartowns picks the drive from the type of file, as it does with drag and drop:
+- **`media_file`** can be an image, a playlist or a folder. Geartowns picks the drive as it does with drag and drop.
   - A [CD-ROM image](CD-ROM#image-formats): `.cue`, `.chd` or `.iso`, an `.m3u` playlist, or a `.zip` with a cue sheet.
+  - A [folder](CD-ROM#folders) to insert as a read-only data CD.
   - A [floppy image](Floppy-Disks#image-formats): `.d77`, `.d88`, `.hdm`, `.xdf`, `.img`, `.mfm`, a raw `.bin`, or a `.zip` with floppy images.
   - A [hard disk image](Hard-Disks#image-formats): `.hdd`, `.h0` to `.h6`, a hard disk `.chd`, or an `.hdm` over 8 MB.
   - An [IC memory card image](IC-Memory-Card#card-images): `.icm`.
@@ -21,7 +22,7 @@ These options put media in a given drive:
 
 | Option | Does |
 |---|---|
-| `--cd FILE` | Inserts a CD-ROM image or an `.m3u` playlist |
+| `--cd PATH` | Inserts a CD-ROM image, a folder as a read-only data CD, or an `.m3u` playlist |
 | `--fd1 FILE` | Inserts a floppy image in drive 1 |
 | `--fd2 FILE` | Inserts a floppy image in drive 2 |
 | `--hd0 FILE` to `--hd6 FILE` | Attaches a hard disk image at that [SCSI ID](Hard-Disks#scsi-and-disk-ids) |
@@ -71,6 +72,12 @@ Boot a CD-ROM game:
 
 ```
 geartowns "Game.cue"
+```
+
+To boot Towns OS from a hard disk with a folder in the CD-ROM drive, use
+
+```
+geartowns --hd0 "Towns OS.hdd" --cd "Transfer"
 ```
 
 Insert a CD-ROM together with the floppy disk that came with it:
