@@ -111,10 +111,13 @@ Each sound source has a volume from 0 to 200, and all start at 100: **FM Volume*
 
 | Option | Choices | Default |
 |---|---|---|
+| Virtual Keyboard Button | L3, R3 or Off. See [Virtual Keyboard](#virtual-keyboard). | L3 |
+| Virtual Keyboard Position | Bottom or Top | Bottom |
+| Virtual Keyboard Opacity | 50%, 65%, 85% or 100% | 85% |
 | Allow Opposing Directions | Disabled, Enabled | Disabled |
 | Mouse Sensitivity | 1 to 15 | 5 |
-| Analog Stick Mouse | Disabled, Left stick, Right stick | Disabled |
-| Analog Mouse Speed | 1 to 10 | 5 |
+| Gamepad Mouse | Disabled, Left stick, Right stick, D-Pad | Disabled |
+| Gamepad Mouse Speed | 1 to 10 | 5 |
 | Keyboard Layout | Host (US), Japanese positions | Host (US) |
 
 ### CD-ROM
@@ -192,7 +195,17 @@ These are the RetroPad buttons for each gamepad:
 | Y, on the 6 button gamepad | X |
 | Z, on the 6 button gamepad | R |
 
-The mouse follows the mouse of RetroArch's first user. With **Analog Stick Mouse**, a stick of the first user's gamepad moves it, and L2 and R2 are its buttons.
+The mouse follows the mouse of RetroArch's first user. With **Gamepad Mouse**, a stick or the D-pad of the first gamepad moves it, and L2 and R2 are its buttons. While the virtual keyboard is open, the mouse and the first gamepad operate the keyboard.
+
+## Virtual Keyboard
+
+Press **L3** on port 1 to show or hide the [virtual keyboard](Keyboard#virtual-keyboard). You can also press `Ctrl+F4` (`Cmd+F4` on Apple systems) with RetroArch's Game Focus on. The game keeps running.
+
+Use the D-pad or left stick to select a key. On the RetroPad, **B** presses it, **Y** holds or releases it, **A** closes the keyboard and **R** moves it to the opposite edge. See [Using a Gamepad](Keyboard#using-a-gamepad) for the full controls. You can also click or tap keys.
+
+Under **Quick Menu → Core Options → Input**, choose **Virtual Keyboard Button** to switch to R3 or turn the gamepad shortcut off. **Virtual Keyboard Position** and **Virtual Keyboard Opacity** control where the keyboard appears and how much of the game shows through it. Moving the keyboard during play also updates the position option in frontends that support changes from the core.
+
+For low-resolution games, the core temporarily increases the output resolution to keep labels readable. RetroArch screenshots can include the keyboard.
 
 ## Keyboard
 

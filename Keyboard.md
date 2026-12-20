@@ -16,6 +16,7 @@ These are the defaults:
 | `Ctrl+F11` | Capture Mouse on and off |
 | `Ctrl+F1` | Open and close the Keyboard Mapper |
 | `Ctrl+F2` | Key Mapping off and on |
+| `Ctrl+F4` | Show or hide the [virtual keyboard](#virtual-keyboard) |
 | `Alt+Enter` | Fullscreen |
 | `Ctrl+Shift+M` | Show or hide the menu bar in fullscreen |
 | `Ctrl+Shift+O` | Insert a CD-ROM image |
@@ -46,7 +47,7 @@ Some programs use key combinations that are also Geartowns hotkeys, such as `Ctr
 
 Turn it on with `Ctrl+F10` or with **Input → Game Focus**, while the machine is on. While it is on:
 
-- Every hotkey is off, except Game Focus (`Ctrl+F10`), Fullscreen (`Alt+Enter`), the Keyboard Mapper (`Ctrl+F1`) and Key Mapping (`Ctrl+F2`).
+- Every hotkey is off, except Game Focus (`Ctrl+F10`), Fullscreen (`Alt+Enter`), the Keyboard Mapper (`Ctrl+F1`), Key Mapping (`Ctrl+F2`) and the virtual keyboard (`Ctrl+F4`).
 - If a mouse is plugged into a port, it is locked inside the window.
 - Gamepad shortcuts keep working.
 - The window title shows that Game Focus is on, and the hotkey that leaves it.
@@ -66,6 +67,42 @@ On macOS, open **System Settings → Keyboard → Keyboard Shortcuts** and check
 - **Input Sources** for `Ctrl+Space`.
 
 Disable or reassign any shortcut that conflicts with the game.
+
+## Virtual Keyboard
+
+Press `Ctrl+F4` (`Cmd+F4` on macOS) or choose **Input → Virtual Keyboard → Show Keyboard**. The game keeps running while you type. You can also open the keyboard with a [gamepad shortcut](Controllers-and-Mouse#gamepad-shortcuts) or in [RetroArch](Libretro-Core#virtual-keyboard).
+
+Click or tap a key to send it directly to the FM Towns. For example, you can type `A` even if your physical A key controls the gamepad. The virtual keyboard uses the Towns layout, including `PF1` through `PF20`, `Execute` (実行) and `Can` (取消). `Brk` and `ESC` are separate keys.
+
+### Pressing and Holding Keys
+
+A key stays down for as long as you press it. This includes `CTRL` and `SHIFT`. Both Shift keys operate the same Towns key.
+
+To keep a key down while you select another one, right-click it or choose **Hold** above the numeric keypad and then tap the key. It turns blue with a double border. Press it again to release it. For example, to send `Ctrl+C`, choose **Hold**, press `CTRL`, press `C`, then press `CTRL` again to release it.
+
+The arrow above the numeric keypad moves the keyboard to the other edge of the picture. **Input → Virtual Keyboard → Position** offers **Bottom** (the default) and **Top**. Geartowns remembers your last choice.
+
+**Input → Virtual Keyboard → Opacity** offers 50%, 65%, 85% (the default) and 100%. Lower values show more of the game through the keys. At 100% the keyboard is opaque.
+
+Click **X** above the numeric keypad or press the hotkey again to close the keyboard. Closing it releases all virtual keys. Switching to another window releases the keys and leaves the keyboard open.
+
+### Using a Gamepad
+
+The gamepad that opened the keyboard controls it. If you opened it with the menu or hotkey, use gamepad 1. Your physical keyboard and a second gamepad can still control the game. If you share one gamepad between both ports, it stops driving both while it operates the keyboard.
+
+| Control | Action |
+|---|---|
+| D-pad or left stick | Move the selection |
+| Bottom face button | Press the selected key until you release the button |
+| Left face button | Keep the selected key down or release it |
+| Right face button | Close the keyboard |
+| Top face button | Backspace |
+| Left shoulder | Hold Shift |
+| Right shoulder | Move the keyboard to the opposite edge |
+| Start | Return |
+| Back or Select | Space |
+
+These controls take priority while the keyboard is open. If the bottom face button opens the keyboard, pressing it again types the selected key. Use the right face button to close it.
 
 ## Keys Used by the Gamepads
 
@@ -127,7 +164,7 @@ The FM Towns has keys that a PC keyboard doesn't. By default, Geartowns places t
 
 On a Japanese keyboard, its own カタカナ/ひらがな, 変換, 無変換, `¥` and `_` keys drive the Towns keys of the same name.
 
-A few Towns keys have no default host key at all, such as 実行, 取消 and the dictionary keys. You can bind them with the [Keyboard Mapper](Keyboard-Mapper).
+A few Towns keys have no default host key at all, such as 実行, 取消 and the dictionary keys. Press them on the [virtual keyboard](#virtual-keyboard) or bind them with the [Keyboard Mapper](Keyboard-Mapper).
 
 ## Paste as Keystrokes
 

@@ -175,7 +175,9 @@ These release the mouse:
 
 Many Geartowns actions can be bound to a gamepad button, in **Input → Host Gamepads → Port 1** or **Port 2** → **Shortcut Configuration**. They have no button by default.
 
-These actions can have a gamepad shortcut: Game Focus, Capture Mouse, Keyboard Mapper, Fullscreen, Show Main Menu, Power On, Power Off, Reset, Pause, Fast Forward, Rewind, Save State, Load State, Save State Slot 1 to 5, Screenshot, Video Recording and Mute All Audio.
+These actions can have a gamepad shortcut: Game Focus, Capture Mouse, Keyboard Mapper, Virtual Keyboard, Fullscreen, Show Main Menu, Power On, Power Off, Reset, Pause, Fast Forward, Rewind, Save State, Load State, Save State Slot 1 to 5, Screenshot, Video Recording and Mute All Audio.
+
+Choose **Virtual Keyboard** to open the [on-screen keyboard](Keyboard#using-a-gamepad) with that gamepad. This works in both **Gamepad** and **Keyboard and Mouse** modes.
 
 Gamepad shortcuts keep working while Game Focus is on.
 

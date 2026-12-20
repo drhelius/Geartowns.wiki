@@ -6,7 +6,7 @@ Before you read this page, it helps to know how keys normally reach the FM Towns
 
 Press `Ctrl+F1` (`Cmd+F1` on macOS), or use **Input → Keyboard → Keyboard Mapper...**. The machine must be on.
 
-The FM Towns stops while the mapper is open, and the mapper shows the FM Towns keyboard on screen.
+The FM Towns stops while the mapper is open, and the mapper shows the FM Towns keyboard on screen. To press a key while the game runs, use the [virtual keyboard](Keyboard#virtual-keyboard).
 
 To go back to the game, press the same hotkey again or click **Close**.
 
