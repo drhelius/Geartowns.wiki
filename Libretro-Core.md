@@ -88,84 +88,127 @@ See [Save States, Rewind and Run-Ahead](Save-States-Rewind-and-Run-Ahead).
 
 ## Core Options
 
-Options marked *(restart)* take effect after you load the content again.
+Open **Quick Menu → Core Options**. To keep a setting for one game, use **Save Game Options**. Most changes take effect when you resume the game. For options marked **(restart)**, use the action below.
+
+| Action | Options |
+| --- | --- |
+| **Quick Menu → Restart** | Boot Device, Assign Drive Letters and Clock Start |
+| **Quick Menu → Close Content**, then load the content again | Floppy MultiDrive, Save Disk, Model, CPU Speed, Main RAM, FPU, Speed Mode, MIDI Card, IC Memory Card, IC Memory Card Size and CMOS |
+| Insert a CD | Preload CD-ROM. For the current disc, resume the game, then eject and reinsert it in **Disc Control**. |
 
 ### Video
 
-| Option | Choices | Default |
-|---|---|---|
-| Aspect Ratio | 1:1 PAR, 4:3 DAR, 16:9 DAR, 16:10 DAR | 4:3 DAR |
-| Native Resolution | Enabled, Disabled | Enabled |
-| Frameskip | Disabled, Auto, Manual | Disabled |
-| Frameskip Threshold (%) | 15 to 60 | 33 |
-
-PAR, the pixel aspect ratio, is the shape of each pixel, and DAR, the display aspect ratio, is the shape of the whole picture. See [Video and Shaders](Video-and-Shaders#aspect-ratio).
-
-**Frameskip** skips frames when the device is too slow, to avoid sound crackles. **Auto** skips when RetroArch reports that the audio buffer is about to run out. **Manual** skips while the audio buffer is below the **Frameskip Threshold**.
+| Option | Choices and effects | Default |
+| --- | --- | --- |
+| **Aspect Ratio** | **1:1 PAR** uses square pixels at monitor resolution. **4:3 DAR**, **16:9 DAR** and **16:10 DAR** set the shape of the whole picture. See [Aspect Ratio](Video-and-Shaders#aspect-ratio). | 4:3 DAR |
+| **Native Resolution** | **Enabled** outputs one pixel per game pixel, useful for shaders. **Disabled** outputs zoomed modes at monitor resolution. See [Video and Shaders](Video-and-Shaders#native-resolution). | Enabled |
+| **Frameskip** | **Disabled** draws every frame. **Auto** skips frames when RetroArch reports that the audio buffer is about to run out. **Manual** uses the threshold below. | Disabled |
+| **Frameskip Threshold (%)** | 15 to 60 in steps of 3. Appears only with **Manual** frameskip. The core skips frames when the audio buffer falls below this percentage. Higher values can reduce crackling at the cost of more skipped frames. | 33 |
 
 ### Audio
 
-Each sound source has a volume from 0 to 200, and all start at 100: **FM Volume**, **PCM Volume**, **CD-DA Volume**, **Buzzer Volume**, **16-bit PCM Volume**, **Built-in MT-32 Volume** and **Built-in General MIDI Volume**. See [Audio and MIDI](Audio-and-MIDI#sound-sources).
+Each volume goes from **0** to **200** in steps of **10**. The default is **100** (normal volume). Set a source to **0** to mute it. The two built-in synth volumes have no effect on an external MIDI port. See [Audio and MIDI](Audio-and-MIDI#sound-sources).
+
+| Option | Sound source |
+| --- | --- |
+| **FM Volume** | YM3438 FM music |
+| **PCM Volume** | Samples played by the RF5C68 |
+| **CD-DA Volume** | Audio tracks on a CD |
+| **Buzzer Volume** | System beeps |
+| **16-bit PCM Volume** | 16-bit samples on the ME, MA, MX, MF / Fresh, EA / Fresh T, Fresh E / ES / ET, HC and Fresh FS / FT |
+| **Built-in MT-32 Volume** | The built-in MT-32 or CM-32L |
+| **Built-in General MIDI Volume** | The built-in General MIDI synth |
 
 ### Input
 
-| Option | Choices | Default |
-|---|---|---|
-| Virtual Keyboard Button | L3, R3 or Off. See [Virtual Keyboard](#virtual-keyboard). | L3 |
-| Virtual Keyboard Position | Bottom or Top | Bottom |
-| Virtual Keyboard Opacity | 50%, 65%, 85% or 100% | 85% |
-| Allow Opposing Directions | Disabled, Enabled | Disabled |
-| Mouse Sensitivity | 1 to 15 | 5 |
-| Gamepad Mouse | Disabled, Left stick, Right stick, D-Pad | Disabled |
-| Gamepad Mouse Speed | 1 to 10 | 5 |
-| Keyboard Layout | Host (US), Japanese positions | Host (US) |
+| Option | Choices and effects | Default |
+| --- | --- | --- |
+| **Virtual Keyboard Button** | **L3** or **R3** on port 1 shows and hides the [virtual keyboard](#virtual-keyboard). **Off** disables the gamepad shortcut. | L3 |
+| **Virtual Keyboard Position** | **Bottom** or **Top** places the keyboard along that edge of the screen. You can also move it with **R** while it's open. | Bottom |
+| **Virtual Keyboard Opacity** | 50%, 65%, 85% or 100%. Lower values show more of the game behind the keys. The labels stay opaque. | 85% |
+| **Allow Opposing Directions** | **Enabled** lets you press up and down or left and right together. **Disabled** blocks these combinations to avoid movement problems in some games. | Disabled |
+| **Mouse Sensitivity** | 1 to 15. Higher values move the pointer farther for the same mouse movement. | 5 |
+| **Gamepad Mouse** | **Disabled** leaves the gamepad controls alone. **Left stick**, **Right stick** or **D-Pad** moves the mouse with the first controller. L2 and R2 click the mouse buttons. **D-Pad** takes over the gamepad directions. One [port](#controllers) must be set to **Mouse**. | Disabled |
+| **Gamepad Mouse Speed** | 1 to 10. Higher values move the pointer faster. Appears only when **Gamepad Mouse** is enabled. | 5 |
+| **Keyboard Layout** | **Host (US)** types the characters printed on a US keyboard. **Japanese positions** maps keys by their position on a Japanese keyboard, useful for typing kana. | Host (US) |
 
 ### CD-ROM
 
-| Option | Choices | Default |
-|---|---|---|
-| Preload CD-ROM (restart) | Disabled, Enabled | Disabled |
-| CD-ROM Read Speed | Auto, 1x, 2x, 4x, 8x | Auto |
-| Fast Forward CD-ROM Loads | Disabled, Enabled | Disabled |
-| Fast Forward CD-ROM Loads Notification | Enabled, Disabled | Enabled |
+| Option | Choices and effects | Default |
+| --- | --- | --- |
+| **Preload CD-ROM (restart)** | **Enabled** loads all tracks into RAM when you insert a disc. This can help with slow storage. **Disabled** reads from the image as needed. | Disabled |
+| **CD-ROM Read Speed** | **Auto** uses the model's drive speed, 2x in high-speed mode on models with a double-speed drive and 1x otherwise. **1x**, **2x**, **4x** or **8x** forces that read speed. | Auto |
+| **Fast Forward CD-ROM Loads** | **Enabled** runs at maximum speed while the game reads data on a still, silent screen. **Disabled** leaves the speed under your control. | Disabled |
+| **Fast Forward CD-ROM Loads Notification** | **Enabled** shows a message when fast forwarding starts. **Disabled** hides the message without changing the speed. | Enabled |
 
-See [CD-ROM](CD-ROM) for what these do.
+Both fast-forward options appear only when the frontend lets the core control fast forwarding. See [CD-ROM](CD-ROM#fast-forward-loads) for how Geartowns detects a load.
 
 ### Floppy
 
-| Option | Choices | Default |
-|---|---|---|
-| Disk Control Floppy Drive | Floppy 1, Floppy 2 | Floppy 1 |
-| Floppy MultiDrive (restart) | Disabled, Enabled | Disabled |
-| Save Disk (restart) | Disabled, Enabled | Disabled |
+| Option | Choices and effects | Default |
+| --- | --- | --- |
+| **Disk Control Floppy Drive** | **Floppy 1** or **Floppy 2** selects the drive for [Disc Control](#changing-discs-and-floppies). Models with a single drive always use drive 1. | Floppy 1 |
+| **Floppy MultiDrive (restart)** | **Enabled** puts the next floppy in the list in drive 2 at startup if the model has a second drive. **Disabled** leaves that drive empty. | Disabled |
+| **Save Disk (restart)** | **Enabled** adds a writable [save disk](#floppy-disks) to the disk list. **Disabled** skips the extra disk. A playlist can still supply one with `#SAVEDISK:`. | Disabled |
 
 ### System
 
-| Option | Choices | Default |
-|---|---|---|
-| Model (restart) | Auto, or one of the 18 models | Auto |
-| CPU Speed (restart) | Auto, 16, 20, 25, 33, 40, 50, 66, 100 MHz | Auto |
-| Main RAM (restart) | Auto, or a size from 1 to 100 MB | Auto |
-| FPU (restart) | Auto, None, 80387 or 487SX | Auto |
-| Speed Mode (restart) | Auto, Compatible, High Speed | Auto |
-| MIDI Card (restart) | Auto, None, FMT-402 | Auto |
-| MIDI Out | Built-in Synth, External Port | Built-in Synth |
-| MIDI Game Music | Auto, General MIDI, MT-32 | Auto |
-| Built-in MT-32 Model | Auto, MT-32 (old), MT-32 (new), CM-32L | Auto |
-| Boot Device (restart) | Auto, CD-ROM, Floppy 1, Floppy 2, Hard Disk ID 0 to 4, IC Memory Card | Auto |
-| Assign Drive Letters (restart) | Enabled, Disabled | Enabled |
-| Fast Hard Disk Timing | Disabled, Enabled | Disabled |
-| IC Memory Card (restart) | Off, Per Game, Shared | Off |
-| IC Memory Card Size (restart) | 64 KB to 64 MB | 1 MB |
-| Clock Start (restart) | Host time, Fixed date | Host time |
-| CMOS (restart) | Shared, Per Game | Shared |
-| CPU Dynarec | Enabled, Disabled | Enabled |
+#### Machine
 
-These work like the menus of the desktop app. See [Machine Settings](Machine-Settings), [Hard Disks](Hard-Disks) and [Audio and MIDI](Audio-and-MIDI).
+| Option | Choices and effects | Default |
+| --- | --- | --- |
+| **Model (restart)** | **Auto** starts with the [game database](Game-Database) recommendation or the FM Towns (Model 1/2). It adjusts the choice for available firmware, 16-bit PCM support and 1.44 MB floppies. Choose a [model below](#model-choices) to select the hardware yourself. | Auto |
+| **CPU Speed (restart)** | **Auto** uses the model's clock or the game's database setting when **Model** is also **Auto**. Choose 16, 20, 25, 33, 40, 50, 66 or 100 MHz to override it. Other devices keep their timing. | Auto |
+| **Main RAM (restart)** | **Auto** uses the model's RAM or the game's database setting when **Model** is also **Auto**. Choose 1, 2, 4, 6, 8, 10, 12, 16, 20, 24, 26, 28, 32, 48, 64, 68, 96 or 100 MB. If the model doesn't offer that size, it uses the next larger size or its maximum. | Auto |
+| **FPU (restart)** | **Auto** keeps the original hardware, adding an FPU when **Model** is **Auto** and the database requests one. **None** leaves the socket empty. **80387 or 487SX** fits the appropriate coprocessor if there's a socket. Built-in FPUs stay active. | Auto |
+| **Speed Mode (restart)** | **Compatible** uses the standard timing. **High Speed** reduces memory waits and enables the CPU cache and double-speed CD drive where available. **Auto** uses high speed when the database selects a 486 or later model and follows the CMOS setting otherwise. | Auto |
 
-**Clock Start** sets the time of the emulated clock when the content starts: the time of your computer, or a fixed date of January 1, 1990.
+#### Model choices
 
-**CPU Dynarec** turns on the dynamic recompiler, which makes the CPU emulation faster. It appears only in builds that include it. See [Machine Settings](Machine-Settings#cpu-dynarec).
+With a specific model selected, **CPU Speed** on **Auto** uses the clock shown here. See [Supported Models](Supported-Models) and [Machine Settings](Machine-Settings) for hardware differences.
+
+| Model | CPU |
+| --- | --- |
+| FM Towns (Model 1/2) | 80386DX 16 MHz |
+| FM Towns 1F/2F | 80386DX 16 MHz |
+| FM Towns 10F/20F | 80386DX 16 MHz |
+| FM Towns II CX | 80386DX 16 MHz |
+| FM Towns II UX | 80386SX 16 MHz |
+| FM Towns II UG | 80386SX 20 MHz |
+| FM Towns II HG | 80386DX 20 MHz |
+| FM Towns II HR | 80486SX 20 MHz |
+| FM Towns II UR | 80486SX 20 MHz |
+| FM Towns II ME | 80486SX 25 MHz |
+| FM Towns II MA | 80486SX 33 MHz |
+| FM Towns II MX | 80486DX2 66 MHz |
+| FM Towns II MF / Fresh | 80486SX 33 MHz |
+| FM Towns II EA / Fresh T | 80486SX 33 MHz |
+| FM Towns II Fresh E / ES / ET | 80486DX2 66 MHz |
+| FM Towns II HC | Pentium 90 MHz |
+| FM Towns II Fresh FS / FT | Am486DX4 100 MHz |
+| FM Towns Marty | 80386SX 16 MHz |
+
+#### MIDI settings
+
+| Option | Choices and effects | Default |
+| --- | --- | --- |
+| **MIDI Card (restart)** | **Auto** fits the card for games the database marks as needing it. **None** leaves it out. **FMT-402** fits the card on any model except the Marty, which has no slot. | Auto |
+| **MIDI Out** | **Built-in Synth** plays music with the core's MT-32 or General MIDI synth. **External Port** sends it to RetroArch's [MIDI output](#midi). | Built-in Synth |
+| **MIDI Game Music** | **Auto** uses the game database or detects the format from the music the game sends. Choose **General MIDI** or **MT-32** to set the format yourself. | Auto |
+| **Built-in MT-32 Model** | **Auto** prefers a CM-32L, then an MT-32. Choose **MT-32 (old)**, **MT-32 (new)** or **CM-32L** to request a specific model. You need its ROMs. | Auto |
+
+#### Boot, storage and performance
+
+| Option | Choices and effects | Default |
+| --- | --- | --- |
+| **Boot Device (restart)** | **Auto** follows the system ROM's boot order. Choose **CD-ROM**, **Floppy 1**, **Floppy 2**, **Hard Disk ID 0** through **Hard Disk ID 4** or **IC Memory Card** to hold the corresponding boot keys. The Model 1/2 and Marty ignore these keys. | Auto |
+| **Assign Drive Letters (restart)** | **Enabled** assigns free drive letters at startup to hard disk partitions missing from the CMOS. With **Disabled**, register them yourself in Towns OS. | Enabled |
+| **Fast Hard Disk Timing** | **Enabled** shortens SCSI transfers and bus delays to about a quarter of their usual duration. **Disabled** uses the original timing. See [Hard Disks](Hard-Disks). | Disabled |
+| **IC Memory Card (restart)** | **Off** leaves the slot empty. **Per Game** keeps a separate card for each game. **Shared** uses one card for all games. | Off |
+| **IC Memory Card Size (restart)** | 64 KB, 128 KB, 256 KB, 512 KB, 1 MB, 2 MB, 4 MB, 8 MB, 16 MB, 32 MB or 64 MB. Sets the size of a [new card](#ic-memory-card). Existing cards keep their size. | 1 MB |
+| **Clock Start (restart)** | **Host time** uses your computer's clock. **Fixed date** starts on January 1, 1990, so players can start with the same clock. | Host time |
+| **CMOS (restart)** | **Shared** keeps one set of machine settings per model. **Per Game** keeps a separate CMOS in each game's save file, useful for [netplay](#netplay). | Shared |
+| **CPU Dynarec** | **Enabled** recompiles CPU instructions for faster emulation in most games. **Disabled** uses the interpreter. Only available in builds with the [recompiler](Machine-Settings#cpu-dynarec). | Enabled |
 
 ## Controllers
 

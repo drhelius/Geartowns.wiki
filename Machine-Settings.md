@@ -153,4 +153,4 @@ The machine settings can also be set for one run from the [command line](Command
 
 ## RetroArch
 
-In the RetroArch core, these settings are core options: **Model (restart)**, **CPU Speed (restart)**, **Main RAM (restart)**, **FPU (restart)**, **Speed Mode (restart)**, **MIDI Card (restart)** and **Boot Device (restart)**. They apply after you load the content again. See [Libretro Core](Libretro-Core#core-options).
+After changing **Model (restart)**, **CPU Speed (restart)**, **Main RAM (restart)**, **FPU (restart)**, **Speed Mode (restart)** or **MIDI Card (restart)**, choose **Quick Menu → Close Content** and load the content again. For **Boot Device (restart)**, choose **Quick Menu → Restart**. See [Libretro Core](Libretro-Core#core-options).

@@ -95,6 +95,6 @@ The VGM recorder saves the music of the FM and PCM chips to a file. See [Screens
 
 ## RetroArch
 
-In the RetroArch core, these settings are core options: a volume for each sound source, **MIDI Out**, **MIDI Game Music** and **Built-in MT-32 Model**. The MIDI card is fitted with the **MIDI Card (restart)** option. **MIDI Out** chooses **Built-in Synth** or **External Port** for all MIDI music.
+In RetroArch, each source has a volume from 0 to 200 in steps of 10, with a default of 100. The [MIDI options](Libretro-Core#midi-settings) include **MIDI Out**, **MIDI Game Music** and **Built-in MT-32 Model**. After changing **MIDI Card (restart)**, close the content and load it again. **MIDI Out** chooses **Built-in Synth** or **External Port** for all MIDI music.
 
 Put the MT-32 ROMs in `<system>/geartowns/mt32`, or directly in `<system>`, RetroArch's system directory. Put the sound banks in `<system>/geartowns/soundfonts`. **External Port** uses RetroArch's MIDI output, set in RetroArch's **Settings → Audio → MIDI**. See [Libretro Core](Libretro-Core#midi).

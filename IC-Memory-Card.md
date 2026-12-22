@@ -59,4 +59,4 @@ The RetroArch core has an **IC Memory Card (restart)** core option:
 - **Per Game**: each game gets its own card, named after the content.
 - **Shared**: one card, `geartowns.icm`, for all content.
 
-The card is kept in the save directory. When it is missing, a blank one is created with the size set in **IC Memory Card Size (restart)**. An existing card keeps its size. See [Libretro Core](Libretro-Core).
+The core keeps cards in the save directory. **IC Memory Card Size (restart)** sets the size of a new card. Existing cards keep their size. After changing either option, close the content and load it again. See [Libretro Core](Libretro-Core#boot-storage-and-performance).

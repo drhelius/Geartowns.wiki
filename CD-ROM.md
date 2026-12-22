@@ -117,4 +117,8 @@ A small CD icon in the top right corner of the screen lights up while the drive 
 
 ## RetroArch
 
-The RetroArch core reads `cue`, `iso` and `chd` images and `m3u` playlists. It doesn't read zipped CD-ROM images, so extract them, or convert them to `chd`. Discs are changed from RetroArch's **Disc Control** menu. See [Libretro Core](Libretro-Core).
+The RetroArch core reads `cue`, `iso` and `chd` images and `m3u` playlists. It doesn't read zipped CD-ROM images, so extract them, or convert them to `chd`. Use RetroArch's **Disc Control** menu to change discs.
+
+**Preload CD-ROM (restart)** takes effect the next time you insert a disc. For the current CD, resume the game, then eject and reinsert it.
+
+**Fast Forward CD-ROM Loads** and **Fast Forward CD-ROM Loads Notification** appear only in frontends that let the core control fast forwarding. The notification is a message when fast forwarding starts. See [Libretro Core](Libretro-Core#cd-rom).
