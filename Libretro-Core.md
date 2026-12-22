@@ -1,6 +1,6 @@
 Geartowns is also a **libretro core**. Libretro is an interface that lets one emulator run inside many frontends, the best known being RetroArch. The core runs the same emulation as the desktop app, on many more platforms, such as Android, iOS, consoles and handhelds.
 
-This page explains how the core differs from the desktop app. The [libretro documentation](https://docs.libretro.com/library/geartowns/) has the full reference.
+This guide explains how to install the core, load games, configure controls and use the core options. See also the [Libretro documentation for Geartowns](https://docs.libretro.com/library/geartowns/).
 
 ## Getting the Core
 
