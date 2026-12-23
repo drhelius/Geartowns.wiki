@@ -72,6 +72,8 @@ Every game has some delay between pressing a button and seeing the result on scr
 
 **Geartowns → Run-Ahead** chooses **Disabled**, the default, **1 Frame**, **2 Frames** or **3 Frames**. Each frame of run-ahead adds the work of running one more frame, so use the lowest value that feels right.
 
+If the computer can't keep full speed, Geartowns lowers the number of frames by itself, down to none, and raises it again, up to your choice, when there is room. A **Run-Ahead reduced** notification tells you when it stays lowered. The setting in the menu doesn't change.
+
 Run-ahead is ignored while fast forwarding, while the debugger is enabled and while the [VGM recorder](Screenshots-and-Recording#vgm-recorder) runs.
 
 ## Fast Forward
