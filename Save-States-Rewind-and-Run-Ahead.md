@@ -88,7 +88,7 @@ To fast forward automatically when a CD-ROM load is detected, see [Fast Forward 
 
 **Geartowns → Pause**, or `Ctrl+Shift+P`, stops the emulation until you resume it.
 
-**Emulator → Pause When Inactive**, on by default, pauses the game while the window doesn't have the focus. It doesn't pause while the [MCP server](MCP-Server-and-Agent-Skills) runs.
+**Emulator → Pause When Inactive**, off by default, pauses the game while the window doesn't have the focus. It doesn't pause while the [MCP server](MCP-Server-and-Agent-Skills) runs.
 
 ## RetroArch
 
