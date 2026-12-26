@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="473" viewBox="0 0 1100 473" role="img">
+<title>Bus arbitration in the expansion unit</title>
+<rect width="1100" height="473" fill="#faf8f0"/>
+<rect width="10" height="473" fill="#007968"/>
+<text x="36" y="41" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" fill="#142f42">Bus arbitration in the expansion unit</text>
+<path d="M36 60 H1068" fill="none" stroke="#b4c6c6"/>
+<g transform="translate(40 72.00) scale(1.0625000)">
+<rect x="17" y="75" width="179" height="198" rx="9" fill="#e9eef3" stroke="#142f42" stroke-width="2"/>
+<text x="106" y="112" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#142f42">System</text>
+<text x="106" y="248" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#536877">Arbiter</text>
+<rect x="265" y="75" width="179" height="198" rx="9" fill="#d7efe8" stroke="#007968" stroke-width="2"/>
+<text x="354" y="112" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#142f42">CN1</text>
+<text x="354" y="248" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#536877">First priority</text>
+<rect x="513" y="75" width="179" height="198" rx="9" fill="#d7efe8" stroke="#007968" stroke-width="2"/>
+<text x="602" y="112" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#142f42">CN2</text>
+<text x="602" y="248" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#536877">Pass-through</text>
+<rect x="761" y="75" width="179" height="198" rx="9" fill="#d7efe8" stroke="#007968" stroke-width="2"/>
+<text x="850" y="112" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#142f42">CN3</text>
+<text x="850" y="248" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#536877">Requester</text>
+<path d="M263 146 L199 146" fill="none" stroke="#ac461d" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M208.85657747278077 141.11657082337928 L199 146 L208.85657747278077 150.88342917662072" fill="none" stroke="#ac461d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M199 198 L263 198" fill="none" stroke="#007968" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M253.14342252721923 202.88342917662072 L263 198 L253.14342252721923 193.11657082337928" fill="none" stroke="#007968" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M511 146 L447 146" fill="none" stroke="#ac461d" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M456.85657747278077 141.11657082337928 L447 146 L456.85657747278077 150.88342917662072" fill="none" stroke="#ac461d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M447 198 L511 198" fill="none" stroke="#007968" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M501.14342252721923 202.88342917662072 L511 198 L501.14342252721923 193.11657082337928" fill="none" stroke="#007968" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M759 146 L695 146" fill="none" stroke="#ac461d" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M704.8565774727808 141.11657082337928 L695 146 L704.8565774727808 150.88342917662072" fill="none" stroke="#ac461d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M695 198 L759 198" fill="none" stroke="#007968" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M749.1434225272192 202.88342917662072 L759 198 L749.1434225272192 193.11657082337928" fill="none" stroke="#007968" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M515 146 H690 M515 198 H690" fill="none" stroke="#536877" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="482" y="39" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#ac461d">Bus request travels toward the system</text>
+<text x="482" y="319" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#007968">Grant travels outward until a requesting card takes it</text>
+</g>
+</svg>

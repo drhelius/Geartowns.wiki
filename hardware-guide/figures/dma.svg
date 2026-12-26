@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="368" viewBox="0 0 1100 368" role="img">
+<title>Four byte transfers and terminal count</title>
+<rect width="1100" height="368" fill="#faf8f0"/>
+<rect width="10" height="368" fill="#007968"/>
+<text x="36" y="41" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" fill="#142f42">Four byte transfers and terminal count</text>
+<path d="M36 60 H1068" fill="none" stroke="#b4c6c6"/>
+<g transform="translate(40 72.00) scale(1.0625000)">
+<rect x="15" y="29" width="206" height="70" rx="9" fill="#e9eef3" stroke="#142f42" stroke-width="2"/>
+<text x="118" y="58" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#142f42">Count = 3</text>
+<text x="118" y="82" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#142f42">address 60000h</text>
+<path d="M118 104 L118 143" fill="none" stroke="#007968" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M113.11657082337928 133.14342252721923 L118 143 L122.88342917662072 133.14342252721923" fill="none" stroke="#007968" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="15" y="151" width="206" height="50" rx="9" fill="#d7efe8" stroke="#007968" stroke-width="2"/>
+<text x="118" y="183" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#007968">Store byte 1</text>
+<path d="M224 65 L245 65" fill="none" stroke="#142f42" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M235.14342252721923 69.88342917662072 L245 65 L235.14342252721923 60.116570823379284" fill="none" stroke="#142f42" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="252" y="29" width="206" height="70" rx="9" fill="#e9eef3" stroke="#142f42" stroke-width="2"/>
+<text x="355" y="58" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#142f42">Count = 2</text>
+<text x="355" y="82" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#142f42">address 60001h</text>
+<path d="M355 104 L355 143" fill="none" stroke="#007968" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M350.1165708233793 133.14342252721923 L355 143 L359.8834291766207 133.14342252721923" fill="none" stroke="#007968" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="252" y="151" width="206" height="50" rx="9" fill="#d7efe8" stroke="#007968" stroke-width="2"/>
+<text x="355" y="183" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#007968">Store byte 2</text>
+<path d="M461 65 L482 65" fill="none" stroke="#142f42" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M472.14342252721923 69.88342917662072 L482 65 L472.14342252721923 60.116570823379284" fill="none" stroke="#142f42" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="489" y="29" width="206" height="70" rx="9" fill="#e9eef3" stroke="#142f42" stroke-width="2"/>
+<text x="592" y="58" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#142f42">Count = 1</text>
+<text x="592" y="82" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#142f42">address 60002h</text>
+<path d="M592 104 L592 143" fill="none" stroke="#007968" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M587.1165708233793 133.14342252721923 L592 143 L596.8834291766207 133.14342252721923" fill="none" stroke="#007968" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="489" y="151" width="206" height="50" rx="9" fill="#d7efe8" stroke="#007968" stroke-width="2"/>
+<text x="592" y="183" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#007968">Store byte 3</text>
+<path d="M698 65 L719 65" fill="none" stroke="#142f42" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M709.1434225272192 69.88342917662072 L719 65 L709.1434225272192 60.116570823379284" fill="none" stroke="#142f42" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="726" y="29" width="206" height="70" rx="9" fill="#fde7d6" stroke="#ac461d" stroke-width="2"/>
+<text x="829" y="58" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#ac461d">Count = 0</text>
+<text x="829" y="82" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#142f42">address 60003h</text>
+<path d="M829 104 L829 143" fill="none" stroke="#007968" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M824.1165708233793 133.14342252721923 L829 143 L833.8834291766207 133.14342252721923" fill="none" stroke="#007968" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="726" y="151" width="206" height="50" rx="9" fill="#d7efe8" stroke="#007968" stroke-width="2"/>
+<text x="829" y="183" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#007968">Store byte 4</text>
+<text x="830" y="239" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#ac461d">Terminal count</text>
+<text x="18" y="239" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#142f42">Each completed byte advances the address by one.</text>
+</g>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="487" viewBox="0 0 1100 487" role="img">
+<title>Moving the view and moving the window</title><desc>The selected picture is 320 by 240. The crop starts at 80,40 in memory and appears at 160,120 on a 640 by 480 display.</desc>
+<rect width="1100" height="487" fill="#faf8f0"/>
+<rect width="10" height="487" fill="#007968"/>
+<text x="36" y="41" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" fill="#142f42">Moving the view and moving the window</text>
+<path d="M36 60 H1068" fill="none" stroke="#b4c6c6"/>
+<g transform="translate(40 32.09) scale(1.1086957)">
+<g font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#142f42">
+
+    <text x="32" y="78" font-weight="bold">Stored page · 1,024 × 512</text>
+    <text x="600" y="78" font-weight="bold">Active raster · 640 × 480</text>
+    <g fill="#142f42" fill-opacity=".04" stroke="#142f42" stroke-width="2">
+      <rect x="32" y="103" width="460.8" height="230.4"/>
+      <rect x="600" y="110" width="288" height="216"/>
+    </g>
+    <g stroke-width="2" fill-opacity=".1">
+      <path d="M68 103V121H32" stroke="#007968" fill="none"/>
+      <path d="M68 121H212V229H68Z" stroke="#007968" fill="#007968"/>
+      <path d="M672 110V164H600" stroke="#ac461d" fill="none"/>
+      <path d="M672 164H816V272H672Z" stroke="#ac461d" fill="#ac461d"/>
+    </g>
+    <circle cx="68" cy="121" r="5" fill="#007968"/>
+    <circle cx="672" cy="164" r="5" fill="#ac461d"/>
+    <g text-anchor="middle" font-weight="bold">
+      <text x="140" y="155" fill="#007968">(80, 40)</text>
+      <text x="140" y="197">320 × 240</text>
+      <text x="744" y="198" fill="#ac461d">(160, 120)</text>
+      <text x="744" y="240">320 × 240</text>
+    </g>
+    <path d="M221 175H405C491 175 491 218 577 218H658" stroke="#142f42" fill="none" stroke-width="3"/>
+    <path d="M664 218L648 210V226Z" fill="#142f42"/>
+    <text x="240" y="159">Same pixels</text>
+    <text x="243" y="260">No enlargement</text>
+    <text x="32" y="370" fill="#007968" font-weight="bold">Source position · XOFF and YOFF</text>
+    <text x="888" y="370" fill="#ac461d" font-weight="bold" text-anchor="end">Window position · HAJ and VAJ</text>
+  </g>
+</g>
+</svg>

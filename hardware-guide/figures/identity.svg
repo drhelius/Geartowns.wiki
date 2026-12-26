@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="427" viewBox="0 0 1100 427" role="img">
+<title>Reading the serial identity ROM</title>
+<rect width="1100" height="427" fill="#faf8f0"/>
+<rect width="10" height="427" fill="#007968"/>
+<text x="36" y="41" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" fill="#142f42">Reading the serial identity ROM</text>
+<path d="M36 60 H1068" fill="none" stroke="#b4c6c6"/>
+<g transform="translate(40 72.00) scale(1.0625000)">
+<text x="238" y="31" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#536877">Reset</text>
+<path d="M238 45 V261" fill="none" stroke="#e9eef3" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="400" y="31" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#536877">Sample</text>
+<path d="M400 45 V261" fill="none" stroke="#e9eef3" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="580" y="31" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#536877">Sample</text>
+<path d="M580 45 V261" fill="none" stroke="#e9eef3" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="760" y="31" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#536877">Sample</text>
+<path d="M760 45 V261" fill="none" stroke="#e9eef3" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="26" y="86" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#142f42">Select#</text>
+<text x="26" y="141" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#142f42">Reset</text>
+<text x="26" y="196" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#142f42">Clock</text>
+<text x="26" y="251" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#142f42">Data bit</text>
+<path d="M176 93 H895 V65 H933" fill="none" stroke="#142f42" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M176 148 H208 V120 H270 V148 H933" fill="none" stroke="#ac461d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M176 175 H320 V203 H457 V175 H521 V203 H637 V175 H701 V203 H817 V175 H881 V203 H933" fill="none" stroke="#007968" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="279" y="225" width="172" height="46" rx="4" fill="#d7efe8" stroke="#007968" stroke-width="2"/>
+<text x="365" y="254" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#142f42">Bit 0</text>
+<rect x="459" y="225" width="172" height="46" rx="4" fill="#d7efe8" stroke="#007968" stroke-width="2"/>
+<text x="545" y="254" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#142f42">Bit 1</text>
+<rect x="639" y="225" width="172" height="46" rx="4" fill="#d7efe8" stroke="#007968" stroke-width="2"/>
+<text x="725" y="254" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#142f42">Bit 2</text>
+<text x="532" y="302" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#142f42">Read data with the clock low. Advance on its rising edge.</text>
+</g>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="428" viewBox="0 0 1100 428" role="img">
+<title>One line at 25.175 MHz</title><desc>The 96-clock sync pulse is followed by 42 clocks of blanking, 640 active clocks and 22 clocks of blanking. Two different status bits give complementary readings.</desc>
+<rect width="1100" height="428" fill="#faf8f0"/>
+<rect width="10" height="428" fill="#007968"/>
+<text x="36" y="41" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" fill="#142f42">One line at 25.175 MHz</text><text x="1067" y="41" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#536877">800 clocks · 31.78 µs</text>
+<path d="M36 60 H1068" fill="none" stroke="#b4c6c6"/>
+<g transform="translate(40 32.09) scale(1.1086957)">
+<g font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#142f42">
+
+
+    <rect x="88" y="86" width="96" height="48" fill="#ac461d"/>
+    <rect x="184" y="86" width="42" height="48" fill="#142f42"/>
+    <rect x="226" y="86" width="640" height="48" fill="#007968"/>
+    <rect x="866" y="86" width="22" height="48" fill="#142f42"/>
+    <g fill="#fff" text-anchor="middle" font-weight="bold">
+      <text x="136" y="116">Sync</text>
+      <text x="546" y="116">640 clocks of picture</text>
+    </g>
+    <path d="M205 86V62H255 M877 86V62H810" fill="none" stroke="#142f42" stroke-width="2"/>
+    <text x="263" y="68">Back porch · 42</text>
+    <text x="802" y="68" text-anchor="end">Front porch · 22</text>
+    <g stroke="#142f42" stroke-dasharray="4 5" opacity=".45">
+      <path d="M88 134V289 M184 134V289 M226 134V289 M866 134V289 M888 134V289"/>
+    </g>
+    <path d="M40 204H88V165H184V204H888V165H907" fill="none" stroke="#ac461d" stroke-width="4"/>
+    <path d="M40 237H88V276H184V237H888V276H907" fill="none" stroke="#007968" stroke-width="4"/>
+    <text x="251" y="187">FR bit 9 · high during sync</text>
+    <text x="251" y="266">FDA0h bit 1 · low during sync</text>
+    <g text-anchor="middle" font-size="17">
+      <text x="88" y="314">0</text>
+      <text x="184" y="314">96</text>
+      <text x="226" y="314">138</text>
+      <text x="535" y="314">Horizontal counter</text>
+      <text x="858" y="314" text-anchor="end">778</text>
+      <text x="889" y="314">0</text>
+    </g>
+  </g>
+</g>
+</svg>

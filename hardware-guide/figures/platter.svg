@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="497" viewBox="0 0 1100 497" role="img">
+<title>One side of a floppy disk</title>
+<rect width="1100" height="497" fill="#faf8f0"/>
+<rect width="10" height="497" fill="#007968"/>
+<text x="36" y="41" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" fill="#142f42">One side of a floppy disk</text>
+<path d="M36 60 H1068" fill="none" stroke="#b4c6c6"/>
+<g transform="translate(40 72.00) scale(1.0625000)">
+<circle cx="227" cy="192" r="161" stroke="#142f42" stroke-width="2" fill="#e9eef3"/>
+<circle cx="227" cy="192" r="67" stroke="#536877" stroke-width="2" fill="none"/>
+<circle cx="227" cy="192" r="79" stroke="#536877" stroke-width="2" fill="none"/>
+<circle cx="227" cy="192" r="91" stroke="#536877" stroke-width="2" fill="none"/>
+<circle cx="227" cy="192" r="103" stroke="#536877" stroke-width="2" fill="none"/>
+<circle cx="227" cy="192" r="115" stroke="#536877" stroke-width="2" fill="none"/>
+<circle cx="227" cy="192" r="127" stroke="#536877" stroke-width="2" fill="none"/>
+<circle cx="227" cy="192" r="139" stroke="#536877" stroke-width="2" fill="none"/>
+<path d="M227 65 A127 127 0 0 1 316.8 102.2 L308.3 110.7 A115 115 0 0 0 227 77Z" fill="#e88851" stroke="#ac461d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="227" cy="192" r="44" stroke="#142f42" stroke-width="2" fill="white"/>
+<circle cx="227" cy="192" r="17" stroke="#142f42" stroke-width="2" fill="#142f42"/>
+<path d="M294 192 L366 192" fill="none" stroke="#142f42" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M274.37615433949867 239.37615433949867 L325.2878425849301 290.2878425849301" fill="none" stroke="#142f42" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M227 259 L227 331" fill="none" stroke="#142f42" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M179.62384566050133 239.3761543394987 L128.7121574150699 290.2878425849301" fill="none" stroke="#142f42" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M160 192 L88 192.00000000000003" fill="none" stroke="#142f42" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M179.6238456605013 144.62384566050133 L128.71215741506987 93.7121574150699" fill="none" stroke="#142f42" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M227 125 L226.99999999999997 53" fill="none" stroke="#142f42" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M274.37615433949867 144.6238456605013 L325.2878425849301 93.71215741506987" fill="none" stroke="#142f42" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M321 192 L415 154 H458 V230 H415 Z" fill="#d7efe8" stroke="#007968" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="335" y="182" width="28" height="20" rx="2" fill="#142f42" stroke="#142f42" stroke-width="2"/>
+<path d="M274 80 L485 40 H535" fill="none" stroke="#ac461d" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="274" cy="80" r="3" stroke="#ac461d" stroke-width="2" fill="#ac461d"/>
+<text x="550" y="46" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#142f42">Record</text>
+<text x="550" y="74" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#536877">Angular position follows rotation.</text>
+<path d="M350 187 L485 154 H535" fill="none" stroke="#ac461d" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="350" cy="187" r="3" stroke="#ac461d" stroke-width="2" fill="#ac461d"/>
+<text x="550" y="160" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#142f42">Head</text>
+<text x="550" y="188" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#536877">Motion selects a different radius.</text>
+<path d="M230 282 L485 284 H535" fill="none" stroke="#ac461d" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="230" cy="282" r="3" stroke="#ac461d" stroke-width="2" fill="#ac461d"/>
+<text x="550" y="290" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#142f42">Track</text>
+<text x="550" y="318" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#536877">One turn at a fixed radius.</text>
+</g>
+</svg>

@@ -42,6 +42,11 @@
 
 - [Libretro Core](Libretro-Core)
 
+**FM Towns Hardware Guide**
+
+- [Contents](FM-Towns-Hardware-Guide)
+- [Download PDF](https://raw.githubusercontent.com/wiki/drhelius/Geartowns/hardware-guide/FM-Towns-Hardware-Guide.pdf)
+
 **Development**
 
 - [Debugger](Debugger)

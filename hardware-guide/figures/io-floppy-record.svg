@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="426" viewBox="0 0 1100 426" role="img">
+<title>One sector in modified frequency modulation</title><desc>Two fields carry separate check bytes. The first names the record and specifies its length. The second holds the user bytes. The head reads from left to right.</desc>
+<rect width="1100" height="426" fill="#faf8f0"/>
+<rect width="10" height="426" fill="#007968"/>
+<text x="36" y="41" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" fill="#142f42">One sector in modified frequency modulation</text><text x="1067" y="41" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#536877">Time →</text>
+<path d="M36 60 H1068" fill="none" stroke="#b4c6c6"/>
+<g transform="translate(40 31.20) scale(1.1333333)">
+<g font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#142f42">
+
+
+    <g text-anchor="middle" fill="white">
+      <path fill="#142f42" d="M32 58h86v58H32z M355 58h84v58h-84z M782 58h86v58h-86z M442 58h76v58h-76z"/>
+      <path fill="#007968" d="M121 58h231v58H121z"/>
+      <path fill="#ac461d" d="M521 58h258v58H521z"/>
+      <text x="75" y="93">Sync</text><text x="236" y="93">Identification</text>
+      <text x="397" y="93">Gap</text><text x="480" y="93">Sync</text>
+      <text x="650" y="93">Data</text><text x="825" y="93">Gap</text>
+    </g>
+    <path d="M121 121v13l-89 40v10 M352 121v13l60 40v10" fill="none" stroke="#007968" stroke-width="2"/>
+    <path d="M521 121v13l-69 40v10 M779 121v13l89 40v10" fill="none" stroke="#ac461d" stroke-width="2"/>
+    <g text-anchor="middle" stroke-width="2">
+      <path fill="none" stroke="#007968" d="M32 188h380v60H32z M173 188v60 M313 188v60"/>
+      <path fill="none" stroke="#ac461d" d="M452 188h416v60H452z M590 188v60 M775 188v60"/>
+      <text x="102" y="224">A1 A1 A1 FE</text><text x="243" y="224">C H R N</text><text x="363" y="224">CRC</text>
+      <text x="521" y="224">A1 A1 A1 FB</text><text x="682" y="224">Payload</text><text x="821" y="224">CRC</text>
+      <text x="222" y="279" fill="#007968">Four address bytes and two check bytes</text>
+      <text x="660" y="279" fill="#ac461d">F8 replaces FB for a deleted record</text>
+    </g>
+    <text x="32" y="318" font-size="16">Each field starts with its own synchronization sequence. Byte values are hexadecimal. Widths are schematic.</text>
+  </g>
+</g>
+</svg>

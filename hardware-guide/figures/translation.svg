@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="544" viewBox="0 0 1100 544" role="img">
+<title>From a linear address to a video byte</title>
+<rect width="1100" height="544" fill="#faf8f0"/>
+<rect width="10" height="544" fill="#007968"/>
+<text x="36" y="41" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" fill="#142f42">From a linear address to a video byte</text>
+<path d="M36 60 H1068" fill="none" stroke="#b4c6c6"/>
+<g transform="translate(40 72.00) scale(1.0625000)">
+<rect x="18" y="18" width="241" height="70" rx="9" fill="#e9eef3" stroke="#142f42" stroke-width="2"/>
+<text x="138.5" y="47" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#142f42">Segment base</text>
+<text x="138.5" y="71" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#142f42">from hidden state</text>
+<text x="288" y="64" font-family="Arial, Helvetica, sans-serif" font-size="32" font-weight="400" text-anchor="middle" fill="#142f42">+</text>
+<rect x="320" y="18" width="219" height="70" rx="9" fill="#e9eef3" stroke="#142f42" stroke-width="2"/>
+<text x="429.5" y="47" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#142f42">Offset</text>
+<text x="429.5" y="71" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#142f42">from instruction</text>
+<path d="M550 53 L627 53" fill="none" stroke="#142f42" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M617.1434225272192 57.883429176620716 L627 53 L617.1434225272192 48.116570823379284" fill="none" stroke="#142f42" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="639" y="18" width="300" height="70" rx="9" fill="#d7efe8" stroke="#007968" stroke-width="2"/>
+<text x="789" y="47" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#007968">Linear address</text>
+<text x="789" y="71" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#142f42">00403124h</text>
+<path d="M789 88 V110 H480 V130" fill="none" stroke="#142f42" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="18" y="130" width="286" height="72" rx="0" fill="#d7efe8" stroke="#007968" stroke-width="2"/>
+<text x="161" y="157" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#142f42">31–22   /   directory</text>
+<text x="161" y="185" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#007968">1</text>
+<rect x="304" y="130" width="286" height="72" rx="0" fill="#d7efe8" stroke="#007968" stroke-width="2"/>
+<text x="447" y="157" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#142f42">21–12   /   table</text>
+<text x="447" y="185" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#007968">3</text>
+<rect x="590" y="130" width="349" height="72" rx="0" fill="#d7efe8" stroke="#007968" stroke-width="2"/>
+<text x="764.5" y="157" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#142f42">11–0   /   offset</text>
+<text x="764.5" y="185" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#007968">124h</text>
+<path d="M161 208 L161 250" fill="none" stroke="#142f42" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M156.11657082337928 240.14342252721923 L161 250 L165.88342917662072 240.14342252721923" fill="none" stroke="#142f42" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M447 208 L447 250" fill="none" stroke="#142f42" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M442.1165708233793 240.14342252721923 L447 250 L451.8834291766207 240.14342252721923" fill="none" stroke="#142f42" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M766 208 L766 331" fill="none" stroke="#142f42" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M761.1165708233793 321.14342252721923 L766 331 L770.8834291766207 321.14342252721923" fill="none" stroke="#142f42" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="18" y="256" width="266" height="70" rx="9" fill="#e9eef3" stroke="#142f42" stroke-width="2"/>
+<text x="151" y="285" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#142f42">Entry at 00020004h</text>
+<text x="151" y="309" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#142f42">table at 00021000h</text>
+<path d="M285 291 L312 291" fill="none" stroke="#142f42" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M302.14342252721923 295.8834291766207 L312 291 L302.14342252721923 286.1165708233793" fill="none" stroke="#142f42" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="319" y="256" width="264" height="70" rx="9" fill="#e9eef3" stroke="#142f42" stroke-width="2"/>
+<text x="451" y="285" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#142f42">Entry at 0002100Ch</text>
+<text x="451" y="309" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#142f42">frame at 80001000h</text>
+<path d="M450 326 V372 H585" fill="none" stroke="#142f42" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M580 372 L607 372" fill="none" stroke="#142f42" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M597.1434225272192 376.8834291766207 L607 372 L597.1434225272192 367.1165708233793" fill="none" stroke="#142f42" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="615" y="337" width="324" height="70" rx="9" fill="#fde7d6" stroke="#ac461d" stroke-width="2"/>
+<text x="777" y="366" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#ac461d">Physical byte</text>
+<text x="777" y="390" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#142f42">80001124h</text>
+<text x="23" y="377" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#536877">CR3 points to 00020000h</text>
+</g>
+</svg>

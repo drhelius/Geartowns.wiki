@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="505" viewBox="0 0 1100 505" role="img">
+<title>From a button press to the next picture</title>
+<rect width="1100" height="505" fill="#faf8f0"/>
+<rect width="10" height="505" fill="#007968"/>
+<text x="36" y="41" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" fill="#142f42">From a button press to the next picture</text>
+<path d="M36 60 H1068" fill="none" stroke="#b4c6c6"/>
+<g transform="translate(40 72.00) scale(1.0625000)">
+<text x="191" y="31" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#536877">0</text>
+<path d="M191 48 V350" fill="none" stroke="#b4c6c6" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="427" y="31" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#536877">16.683</text>
+<path d="M427 48 V350" fill="none" stroke="#b4c6c6" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="663" y="31" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#536877">33.366</text>
+<path d="M663 48 V350" fill="none" stroke="#b4c6c6" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="899" y="31" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#536877">50.049 ms</text>
+<path d="M899 48 V350" fill="none" stroke="#b4c6c6" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="26" y="102" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#142f42">Display</text>
+<text x="26" y="158" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#142f42">Draw</text>
+<text x="26" y="214" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#142f42">CPU</text>
+<text x="26" y="270" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#142f42">Disc sectors</text>
+<text x="26" y="326" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#142f42">Engine loop</text>
+<rect x="192" y="74" width="233" height="42" rx="4" fill="#e9eef3" stroke="none" stroke-width="2"/>
+<text x="309" y="102" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#142f42">Previous image</text>
+<rect x="192" y="131" width="124" height="42" rx="4" fill="#e9eef3" stroke="none" stroke-width="2"/>
+<text x="254" y="159" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#142f42">Old</text>
+<rect x="428" y="74" width="233" height="42" rx="4" fill="#e9eef3" stroke="none" stroke-width="2"/>
+<text x="545" y="102" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#142f42">Old position</text>
+<rect x="428" y="131" width="124" height="42" rx="4" fill="#d7efe8" stroke="none" stroke-width="2"/>
+<text x="490" y="159" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#142f42">New</text>
+<rect x="664" y="74" width="233" height="42" rx="4" fill="#d7efe8" stroke="none" stroke-width="2"/>
+<text x="781" y="102" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#142f42">New position</text>
+<rect x="664" y="131" width="124" height="42" rx="4" fill="#d7efe8" stroke="none" stroke-width="2"/>
+<text x="726" y="159" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#142f42">New</text>
+<rect x="335" y="187" width="78" height="42" rx="4" fill="#fde7d6" stroke="#ac461d" stroke-width="2"/>
+<text x="374" y="215" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#ac461d">Window</text>
+<path d="M416 200 L448 176" fill="none" stroke="#ac461d" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M443.0447955277478 185.82068982496503 L448 176 L437.18468051580294 178.0072031423719" fill="none" stroke="#ac461d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M235 278 v-33" fill="none" stroke="#ac461d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="269" y="270" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="middle" fill="#ac461d">2 KiB</text>
+<path d="M423.6 278 v-33" fill="none" stroke="#ac461d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="457.6" y="270" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="middle" fill="#ac461d">2 KiB</text>
+<path d="M612.2 278 v-33" fill="none" stroke="#ac461d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="646.2" y="270" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="middle" fill="#ac461d">2 KiB</text>
+<path d="M800.8 278 v-33" fill="none" stroke="#ac461d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="834.8" y="270" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="middle" fill="#ac461d">2 KiB</text>
+<path d="M190 324 H900" fill="none" stroke="#142f42" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M191.0 308 v32" stroke="#007968" stroke-width="2"/>
+<path d="M277.9 308 v32" stroke="#007968" stroke-width="2"/>
+<path d="M364.8 308 v32" stroke="#007968" stroke-width="2"/>
+<path d="M451.7 308 v32" stroke="#007968" stroke-width="2"/>
+<path d="M538.6 308 v32" stroke="#007968" stroke-width="2"/>
+<path d="M625.5 308 v32" stroke="#007968" stroke-width="2"/>
+<path d="M712.5 308 v32" stroke="#007968" stroke-width="2"/>
+<path d="M799.4 308 v32" stroke="#007968" stroke-width="2"/>
+<path d="M886.3 308 v32" stroke="#007968" stroke-width="2"/>
+<text x="539" y="378" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#536877">One drawing pass uses 128 records. Sector and sound phases are illustrative.</text>
+</g>
+</svg>

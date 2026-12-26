@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="453" viewBox="0 0 1100 453" role="img">
+<title>A row and a column on a 32-bit module</title>
+<rect width="1100" height="453" fill="#faf8f0"/>
+<rect width="10" height="453" fill="#007968"/>
+<text x="36" y="41" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" fill="#142f42">A row and a column on a 32-bit module</text>
+<path d="M36 60 H1068" fill="none" stroke="#b4c6c6"/>
+<g transform="translate(40 72.00) scale(1.0625000)">
+<path d="M255 49 V309" fill="none" stroke="#bfd4d5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="255" y="31" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#536877">Row latch</text>
+<path d="M440 49 V309" fill="none" stroke="#bfd4d5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="440" y="31" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#536877">Column latch</text>
+<path d="M681 49 V309" fill="none" stroke="#bfd4d5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="681" y="31" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#536877">Data valid</text>
+<text x="22" y="99" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#142f42">MA0–MA8</text>
+<text x="22" y="161" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#142f42">RAS#</text>
+<text x="22" y="223" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#142f42">CAS0–3#</text>
+<text x="22" y="285" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#142f42">D0–D31</text>
+<path d="M183 93 l12 -22 h126 l12 22 -12 22 h-126Z" fill="#d7efe8" stroke="#007968" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="258" y="100" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#007968">Row</text>
+<path d="M352 93 l12 -22 h184 l12 22 -12 22 h-184Z" fill="#d7efe8" stroke="#007968" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="456" y="100" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#007968">Column</text>
+<path d="M616 279 l12 -22 h166 l12 22 -12 22 h-166Z" fill="#fde7d6" stroke="#ac461d" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="711" y="286" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#ac461d">Data</text>
+<path d="M167 135 H255 V169 H846 V135 H922" fill="none" stroke="#142f42" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M167 197 H440 V231 H791 V197 H922" fill="none" stroke="#007968" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M165 279 H616 M806 279 H925" fill="none" stroke="#ac461d" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+</svg>

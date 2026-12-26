@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="555" viewBox="0 0 1100 555" role="img">
+<title>The original system    /    functional paths</title>
+<rect width="1100" height="555" fill="#faf8f0"/>
+<rect width="10" height="555" fill="#007968"/>
+<text x="36" y="41" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" fill="#142f42">The original system    /    functional paths</text>
+<path d="M36 60 H1068" fill="none" stroke="#b4c6c6"/>
+<g transform="translate(40 72.00) scale(1.0625000)">
+<rect x="15" y="20" width="220" height="70" rx="9" fill="#e9eef3" stroke="#142f42" stroke-width="2"/>
+<text x="125" y="49" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#142f42">80386</text>
+<text x="125" y="73" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#142f42">instructions</text>
+<path d="M125 90 V137" fill="none" stroke="#142f42" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="251" y="20" width="220" height="70" rx="9" fill="#e9eef3" stroke="#142f42" stroke-width="2"/>
+<text x="361" y="49" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#142f42">Main RAM</text>
+<text x="361" y="73" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#142f42">code and data</text>
+<path d="M361 90 V137" fill="none" stroke="#142f42" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="487" y="20" width="220" height="70" rx="9" fill="#e9eef3" stroke="#142f42" stroke-width="2"/>
+<text x="597" y="49" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#142f42">ROM</text>
+<text x="597" y="73" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#142f42">startup and resources</text>
+<path d="M597 90 V137" fill="none" stroke="#142f42" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="723" y="20" width="220" height="70" rx="9" fill="#e9eef3" stroke="#142f42" stroke-width="2"/>
+<text x="833" y="49" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#142f42">Board controls</text>
+<text x="833" y="73" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#142f42">timers, IRQ and DMA</text>
+<path d="M833 90 V137" fill="none" stroke="#142f42" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="15" y="130" width="928" height="46" rx="9" fill="#142f42" stroke="none" stroke-width="2"/>
+<text x="479" y="160" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="white">Address, data and control</text>
+<path d="M125 176 V215" fill="none" stroke="#142f42" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="15" y="215" width="220" height="70" rx="9" fill="#d7efe8" stroke="#007968" stroke-width="2"/>
+<text x="125" y="244" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#007968">Storage</text>
+<text x="125" y="268" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#142f42">drive controllers</text>
+<rect x="15" y="346" width="220" height="70" rx="9" fill="#fde7d6" stroke="#ac461d" stroke-width="2"/>
+<text x="125" y="375" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#ac461d">Media</text>
+<text x="125" y="399" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#142f42">disc and disk</text>
+<path d="M125 290 L125 341" fill="none" stroke="#ac461d" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M120.11657082337928 331.14342252721923 L125 341 L129.88342917662072 331.14342252721923" fill="none" stroke="#ac461d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M125 341 L125 290" fill="none" stroke="#ac461d" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M129.88342917662072 299.85657747278077 L125 290 L120.11657082337928 299.85657747278077" fill="none" stroke="#ac461d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M361 176 V215" fill="none" stroke="#142f42" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="251" y="215" width="220" height="70" rx="9" fill="#d7efe8" stroke="#007968" stroke-width="2"/>
+<text x="361" y="244" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#007968">Display</text>
+<text x="361" y="268" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#142f42">drawing and VRAM</text>
+<rect x="251" y="346" width="220" height="70" rx="9" fill="#fde7d6" stroke="#ac461d" stroke-width="2"/>
+<text x="361" y="375" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#ac461d">Scanout</text>
+<text x="361" y="399" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#142f42">RGB to monitor</text>
+<path d="M361 290 L361 341" fill="none" stroke="#ac461d" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M356.1165708233793 331.14342252721923 L361 341 L365.8834291766207 331.14342252721923" fill="none" stroke="#ac461d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M597 176 V215" fill="none" stroke="#142f42" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="487" y="215" width="220" height="70" rx="9" fill="#d7efe8" stroke="#007968" stroke-width="2"/>
+<text x="597" y="244" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#007968">Sound</text>
+<text x="597" y="268" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#142f42">synthesis and samples</text>
+<rect x="487" y="346" width="220" height="70" rx="9" fill="#fde7d6" stroke="#ac461d" stroke-width="2"/>
+<text x="597" y="375" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#ac461d">Mixer</text>
+<text x="597" y="399" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#142f42">stereo output</text>
+<path d="M597 290 L597 341" fill="none" stroke="#ac461d" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M592.1165708233793 331.14342252721923 L597 341 L601.8834291766207 331.14342252721923" fill="none" stroke="#ac461d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M833 176 V215" fill="none" stroke="#142f42" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="723" y="215" width="220" height="70" rx="9" fill="#d7efe8" stroke="#007968" stroke-width="2"/>
+<text x="833" y="244" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#007968">Interfaces</text>
+<text x="833" y="268" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#142f42">ports and buffers</text>
+<rect x="723" y="346" width="220" height="70" rx="9" fill="#fde7d6" stroke="#ac461d" stroke-width="2"/>
+<text x="833" y="375" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#ac461d">External devices</text>
+<text x="833" y="399" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#142f42">keys, pads and cables</text>
+<path d="M833 290 L833 341" fill="none" stroke="#ac461d" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M828.1165708233793 331.14342252721923 L833 341 L837.8834291766207 331.14342252721923" fill="none" stroke="#ac461d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M833 341 L833 290" fill="none" stroke="#ac461d" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M837.8834291766207 299.85657747278077 L833 290 L828.1165708233793 299.85657747278077" fill="none" stroke="#ac461d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+</svg>

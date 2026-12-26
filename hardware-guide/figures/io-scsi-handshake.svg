@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="430" viewBox="0 0 1100 430" role="img">
+<title>Asynchronous SCSI    /    one incoming byte</title><desc>The target puts a byte on the bus and raises request. The host reads the data port to acknowledge it. The target drops request, then the host drops acknowledge. High means asserted.</desc>
+<rect width="1100" height="430" fill="#faf8f0"/>
+<rect width="10" height="430" fill="#007968"/>
+<text x="36" y="41" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" fill="#142f42">Asynchronous SCSI    /    one incoming byte</text><text x="1067" y="41" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#536877">Time →</text>
+<path d="M36 60 H1068" fill="none" stroke="#b4c6c6"/>
+<g transform="translate(40 31.20) scale(1.1333333)">
+<g font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#142f42">
+
+
+    <path d="M300 75V254 M452 75V254 M603 75V254 M757 75V254" stroke="#142f42" stroke-dasharray="4 6" fill="none"/>
+    <g text-anchor="middle" font-weight="bold">
+      <text x="300" y="66">1</text><text x="452" y="66">2</text><text x="603" y="66">3</text><text x="757" y="66">4</text>
+    </g>
+    <text x="28" y="108">Data + parity</text><text x="28" y="172">Target REQ</text><text x="28" y="237">Host ACK</text>
+    <path d="M175 102h65l13-18h258l13 18h342 M240 102l13 18h258l13-18" fill="none" stroke="#142f42" stroke-width="2.5"/>
+    <text x="383" y="108" text-anchor="middle" fill="#142f42">Stable byte</text>
+    <path d="M175 184h125v-40h303v40h263" stroke="#007968" stroke-width="4" fill="none"/>
+    <path d="M175 249h277v-40h305v40h109" stroke="#ac461d" stroke-width="4" fill="none"/>
+    <text x="28" y="288" fill="#007968">1 · Request transfer</text><text x="255" y="288" fill="#ac461d">2 · Accept byte</text>
+    <text x="468" y="288" fill="#007968">3 · Release REQ</text><text x="683" y="288" fill="#ac461d">4 · Release ACK</text>
+    <text x="28" y="323" font-size="16">High means asserted. The intervals depend on both devices. A new request must wait until step 4.</text>
+  </g>
+</g>
+</svg>

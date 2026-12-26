@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="418" viewBox="0 0 1100 418" role="img">
+<title>The last microseconds before a minute change</title>
+<rect width="1100" height="418" fill="#faf8f0"/>
+<rect width="10" height="418" fill="#007968"/>
+<text x="36" y="41" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" fill="#142f42">The last microseconds before a minute change</text>
+<path d="M36 60 H1068" fill="none" stroke="#b4c6c6"/>
+<g transform="translate(40 72.00) scale(1.0625000)">
+<rect x="278" y="54" width="512" height="198" rx="0" fill="#e9eef3" stroke="none" stroke-width="2"/>
+<path d="M278 52 V250" fill="none" stroke="#bfd0dc" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="278" y="37" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#142f42">0</text>
+<path d="M571 52 V250" fill="none" stroke="#bfd0dc" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="571" y="37" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#142f42">244</text>
+<path d="M717 52 V250" fill="none" stroke="#bfd0dc" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="717" y="37" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#142f42">366</text>
+<path d="M790 52 V250" fill="none" stroke="#bfd0dc" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="790" y="37" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#142f42">427 µs</text>
+<text x="29" y="88" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#142f42">READY</text>
+<text x="29" y="140" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#142f42">D1</text>
+<text x="29" y="192" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#142f42">D2 at 59 s</text>
+<text x="29" y="244" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#142f42">D0</text>
+<path d="M176 68 H278 V96 H790 V68 H924" fill="none" stroke="#142f42" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M176 120 H571 V148 H717 V120 H924" fill="none" stroke="#ac461d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M176 172 H571 V200 H717 V172 H924" fill="none" stroke="#ac461d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M176 252 H204 V252 H717 V224 H924" fill="none" stroke="#007968" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="530" y="289" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#142f42">Time from the falling edge of READY</text>
+</g>
+</svg>

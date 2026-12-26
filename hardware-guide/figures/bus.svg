@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="443" viewBox="0 0 1100 443" role="img">
+<title>A 386 read with one wait state</title>
+<rect width="1100" height="443" fill="#faf8f0"/>
+<rect width="10" height="443" fill="#007968"/>
+<text x="36" y="41" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" fill="#142f42">A 386 read with one wait state</text>
+<path d="M36 60 H1068" fill="none" stroke="#b4c6c6"/>
+<g transform="translate(40 72.00) scale(1.0625000)">
+<path d="M200 48 V281" fill="none" stroke="#c7d7de" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="313" y="31" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#142f42">T1</text>
+<path d="M425 48 V281" fill="none" stroke="#c7d7de" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="538" y="31" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#142f42">T2 · wait</text>
+<path d="M650 48 V281" fill="none" stroke="#c7d7de" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="763" y="31" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#142f42">T2 · complete</text>
+<path d="M875 48 V281" fill="none" stroke="#c7d7de" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="31" y="83" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#142f42">Bus clock</text>
+<text x="31" y="143" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#142f42">ADS#</text>
+<text x="31" y="203" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#142f42">READY#</text>
+<text x="31" y="263" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#142f42">Data</text>
+<path d="M200 60 h112.5 V88 h112.5 V60 h112.5 V88 h112.5 V60 h112.5 V88 h112.5" fill="none" stroke="#142f42" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M200 120 h45 V148 h45 h45 h45 h45 h45 V120 h45 h45 h45 h45 h45 h45 h45 h45 h45" fill="none" stroke="#007968" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M200 180 h45 h45 h45 h45 h45 h45 h45 h45 h45 h45 h45 h45 V208 h45 h45 h45" fill="none" stroke="#ac461d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M200 254 H731 L746 235 H895 L910 254 L895 273 H746 L731 254" fill="#d7efe8" stroke="#007968" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="816" y="261" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#007968">valid</text>
+<text x="650" y="311" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#ac461d">Not ready</text>
+<text x="874" y="311" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#007968">Accept</text>
+</g>
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="456" viewBox="0 0 1100 456" role="img">
+<title>Vertical sync    /    IRQ11</title>
+<rect width="1100" height="456" fill="#faf8f0"/>
+<rect width="10" height="456" fill="#007968"/>
+<text x="36" y="41" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" fill="#142f42">Vertical sync    /    IRQ11</text>
+<path d="M36 60 H1068" fill="none" stroke="#b4c6c6"/>
+<g transform="translate(40 72.00) scale(1.0625000)">
+<rect x="20" y="25" width="209" height="70" rx="9" fill="#d7efe8" stroke="#007968" stroke-width="2"/>
+<text x="124.5" y="54" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#007968">Display</text>
+<text x="124.5" y="78" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#142f42">IRQ11</text>
+<rect x="277" y="25" width="174" height="70" rx="9" fill="#e9eef3" stroke="#142f42" stroke-width="2"/>
+<text x="364" y="54" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#142f42">Slave</text>
+<text x="364" y="78" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#142f42">input 3</text>
+<rect x="506" y="25" width="174" height="70" rx="9" fill="#e9eef3" stroke="#142f42" stroke-width="2"/>
+<text x="593" y="54" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#142f42">Master</text>
+<text x="593" y="78" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#142f42">input 7</text>
+<rect x="734" y="25" width="201" height="70" rx="9" fill="#fde7d6" stroke="#ac461d" stroke-width="2"/>
+<text x="834.5" y="54" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#ac461d">CPU</text>
+<text x="834.5" y="78" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#142f42">vector 4Bh</text>
+<path d="M234 60 L270 60" fill="none" stroke="#142f42" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M260.14342252721923 64.88342917662072 L270 60 L260.14342252721923 55.116570823379284" fill="none" stroke="#142f42" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M456 60 L499 60" fill="none" stroke="#142f42" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M489.14342252721923 64.88342917662072 L499 60 L489.14342252721923 55.116570823379284" fill="none" stroke="#142f42" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M685 60 L727 60" fill="none" stroke="#142f42" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M717.1434225272192 64.88342917662072 L727 60 L717.1434225272192 55.116570823379284" fill="none" stroke="#142f42" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="480" y="139" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#536877">REQUEST AND ACKNOWLEDGE</text>
+<path d="M44 163 H910" fill="none" stroke="#e9eef3" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="21" y="199" width="284" height="70" rx="9" fill="#d7efe8" stroke="#007968" stroke-width="2"/>
+<text x="163" y="228" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#007968">Clear the source</text>
+<text x="163" y="252" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#142f42">write to 05CAh</text>
+<rect x="331" y="199" width="284" height="70" rx="9" fill="#e9eef3" stroke="#142f42" stroke-width="2"/>
+<text x="473" y="228" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#142f42">Release slave 3</text>
+<text x="473" y="252" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#142f42">63h to 0010h</text>
+<rect x="641" y="199" width="284" height="70" rx="9" fill="#e9eef3" stroke="#142f42" stroke-width="2"/>
+<text x="783" y="228" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#142f42">Release master 7</text>
+<text x="783" y="252" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#142f42">67h to 0000h</text>
+<path d="M307 234 L327 234" fill="none" stroke="#142f42" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M317.14342252721923 238.88342917662072 L327 234 L317.14342252721923 229.11657082337928" fill="none" stroke="#142f42" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M617 234 L637 234" fill="none" stroke="#142f42" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M627.1434225272192 238.88342917662072 L637 234 L627.1434225272192 229.11657082337928" fill="none" stroke="#142f42" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="480" y="313" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#536877">HANDLER SEQUENCE WITH SPECIFIC END-OF-INTERRUPT COMMANDS</text>
+</g>
+</svg>

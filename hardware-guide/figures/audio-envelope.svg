@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="490" viewBox="0 0 1100 490" role="img">
+<title>Envelope of a single FM operator</title><desc>The attack reaches the peak. The decay falls to a threshold, then the sustain rate sets the next slope. At key off, release starts from the level already reached.</desc>
+<rect width="1100" height="490" fill="#faf8f0"/>
+<rect width="10" height="490" fill="#007968"/>
+<text x="36" y="41" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" fill="#142f42">Envelope of a single FM operator</text>
+<path d="M36 60 H1068" fill="none" stroke="#b4c6c6"/>
+<g transform="translate(40 72.00) scale(1.1333333)">
+<rect x="441" y="51" width="218" height="227" fill="#d7efe8"/>
+  <g fill="none" stroke="#142f42" stroke-width="2">
+    <path d="M92 48V278H865M85 58L92 48 99 58M855 271L865 278 855 285"/>
+    <path d="M119 278V287M659 278V287"/>
+  </g>
+  <g stroke="#8ba1af" stroke-width="1.5" stroke-dasharray="6 6" fill="none">
+    <path d="M119 50V278M278 50V278M441 50V278M659 50V278"/>
+    <path d="M92 70H278M92 156H441"/>
+  </g>
+  <path d="M441 156h13M461 156h13M481 156h13M501 156h13M521 156h13M541 156h13M561 156h13M581 156h13M601 156h13M621 156h13M641 156h13" stroke="#ac461d" stroke-width="3" fill="none"/>
+  <path d="M119 277Q145 72 278 70L441 156 659 195 810 277" fill="none" stroke="#007968" stroke-width="5"/>
+  <g fill="#007968"><circle cx="278" cy="70" r="6"/><circle cx="441" cy="156" r="6"/><circle cx="659" cy="195" r="6"/></g>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#142f42" text-anchor="middle">
+    <g font-size="20" font-weight="bold"><text x="198" y="33">Attack</text><text x="360" y="33">Decay</text><text x="550" y="33">Sustain</text><text x="742" y="33">Release</text></g>
+    <text x="77" y="76" text-anchor="end">Peak</text><text x="77" y="283" text-anchor="end">Quiet</text>
+    <text x="119" y="312">Key on</text><text x="659" y="312">Key off</text><text x="842" y="312">Time</text>
+    <text x="274" y="145">Sustain level</text>
+    <text x="550" y="141" fill="#ac461d">Zero sustain rate</text><text x="550" y="216" fill="#007968">Slow fade</text>
+    <text x="54" y="33">dB</text>
+  </g>
+</g>
+</svg>

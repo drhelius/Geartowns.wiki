@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="462" viewBox="0 0 1100 462" role="img">
+<title>Four-byte groups in standard video RAM</title><desc>The first and third four-byte groups in the combined view come from consecutive locations in A. The second and fourth come from consecutive locations in B.</desc>
+<rect width="1100" height="462" fill="#faf8f0"/>
+<rect width="10" height="462" fill="#007968"/>
+<text x="36" y="41" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" fill="#142f42">Four-byte groups in standard video RAM</text>
+<path d="M36 60 H1068" fill="none" stroke="#b4c6c6"/>
+<g transform="translate(40 32.09) scale(1.1086957)">
+<g font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#142f42">
+
+    <text x="26" y="88" font-weight="bold" fill="#007968">Bank A</text>
+    <text x="26" y="113">Split view</text>
+    <text x="26" y="186" font-weight="bold">Combined</text>
+    <text x="26" y="211">CPU view</text>
+    <text x="26" y="284" font-weight="bold" fill="#ac461d">Bank B</text>
+    <text x="26" y="309">Split view</text>
+    <g fill="#007968">
+      <rect x="162" y="60" width="172" height="65" rx="5"/>
+      <rect x="342" y="60" width="172" height="65" rx="5"/>
+      <rect x="162" y="158" width="172" height="65" rx="5"/>
+      <rect x="522" y="158" width="172" height="65" rx="5"/>
+    </g>
+    <g fill="#ac461d">
+      <rect x="342" y="158" width="172" height="65" rx="5"/>
+      <rect x="702" y="158" width="172" height="65" rx="5"/>
+      <rect x="342" y="256" width="172" height="65" rx="5"/>
+      <rect x="522" y="256" width="172" height="65" rx="5"/>
+    </g>
+    <g stroke-width="3" fill="none">
+      <path d="M248 125V158 M428 125V141H608V158" stroke="#007968"/>
+      <path d="M428 223V256 M788 223V239H608V256" stroke="#ac461d"/>
+    </g>
+    <g text-anchor="middle" fill="#fff">
+      <text x="248" y="86">A0</text><text x="248" y="110">80000000h</text>
+      <text x="428" y="86">A1</text><text x="428" y="110">80000004h</text>
+      <text x="248" y="184">A0</text><text x="248" y="208">80100000h</text>
+      <text x="428" y="184">B0</text><text x="428" y="208">80100004h</text>
+      <text x="608" y="184">A1</text><text x="608" y="208">80100008h</text>
+      <text x="788" y="184">B1</text><text x="788" y="208">8010000Ch</text>
+      <text x="428" y="282">B0</text><text x="428" y="306">80040000h</text>
+      <text x="608" y="282">B1</text><text x="608" y="306">80040004h</text>
+    </g>
+    <text x="26" y="355">Each address marks the first byte of a group on a machine with a 32-bit address bus.</text>
+  </g>
+</g>
+</svg>

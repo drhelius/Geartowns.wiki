@@ -37,6 +37,12 @@ Geartowns is a very accurate, cross-platform emulator of the Fujitsu FM Towns, a
 
 - [Libretro Core](Libretro-Core): how the core differs from the desktop app, its options and its controls.
 
+## FM Towns Hardware Guide
+
+[Read the guide](FM-Towns-Hardware-Guide) to explore how the FM Towns, FM Towns II and Marty work. Its 23 chapters follow instructions, pixels, sound and data through the hardware, with timing diagrams and worked examples. Three appendices cover connectors, I/O ports and clock rates.
+
+[Start with Chapter 1](FM-Towns-Hardware-Guide-01) · [Download the PDF](https://raw.githubusercontent.com/wiki/drhelius/Geartowns/hardware-guide/FM-Towns-Hardware-Guide.pdf) (187 pages)
+
 ## For Developers
 
 - [Debugger](Debugger): breakpoints, memory, tracing, profiling and hardware inspection.

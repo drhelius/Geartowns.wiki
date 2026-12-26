@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="604" viewBox="0 0 1100 604" role="img">
+<title>Stereo mixer and mono recording path</title><desc>The stereo sum divides before the final output gate. One path goes to the line output and volume control. Another adds left and right for the mono recording converter.</desc>
+<rect width="1100" height="604" fill="#faf8f0"/>
+<rect width="10" height="604" fill="#007968"/>
+<text x="36" y="41" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" fill="#142f42">Stereo mixer and mono recording path</text>
+<path d="M36 60 H1068" fill="none" stroke="#b4c6c6"/>
+<g transform="translate(40 72.00) scale(1.1333333)">
+<defs><marker id="a" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path fill="#142f42" d="M0 0 7 3.5 0 7Z"/></marker></defs>
+
+  <g fill="#d7efe8" stroke="#007968" stroke-width="2">
+    <rect x="22" y="52" width="198" height="68" rx="6"/><rect x="22" y="148" width="198" height="68" rx="6"/>
+    <rect x="22" y="244" width="198" height="68" rx="6"/><rect x="22" y="340" width="198" height="68" rx="6"/>
+    <rect x="265" y="52" width="148" height="356" rx="6"/>
+    <rect x="510" y="100" width="142" height="68" rx="6"/>
+    <rect x="704" y="40" width="175" height="57" rx="6"/><rect x="704" y="161" width="175" height="100" rx="6"/>
+  </g>
+  <g fill="#fff3eb" stroke="#ac461d" stroke-width="2">
+    <rect x="510" y="310" width="142" height="86" rx="6"/><rect x="704" y="310" width="175" height="86" rx="6"/>
+  </g>
+  <g fill="none" stroke="#142f42" stroke-width="2" marker-end="url(#a)">
+    <path d="M220 86H261"/><path d="M220 182H261"/><path d="M220 278H261"/><path d="M220 374H261"/>
+    <path d="M413 230H461V134H506"/><path d="M461 230V353H506"/>
+    <path d="M652 134H678V68H700"/><path d="M678 134V211H700"/><path d="M652 353H700"/>
+  </g>
+  <g fill="#142f42"><circle cx="461" cy="230" r="5"/><circle cx="678" cy="134" r="5"/></g>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#142f42" text-anchor="middle">
+    <text x="121" y="79">FM and PCM</text><text x="121" y="103">Source gates</text>
+    <text x="121" y="175">Line and 16-bit PCM</text><text x="121" y="199">Volume 1</text>
+    <text x="121" y="271">CD, mic and modem</text><text x="121" y="295">Volume 2</text>
+    <text x="121" y="367">Buzzer</text><text x="121" y="391">Timer controls</text>
+    <g font-weight="bold" font-size="20"><text x="339" y="225">Left mix</text><text x="339" y="251">Right mix</text></g>
+    <text x="581" y="128">Final gate</text><text x="581" y="152">04ECh bit 6</text>
+    <text x="791" y="75">Line output</text><text x="791" y="191">Manual volume</text><text x="791" y="217">Headphones or</text><text x="791" y="241">mono speaker</text>
+    <text x="581" y="347">Left + right</text><text x="581" y="371">Low-pass filter</text>
+    <text x="791" y="347">Mono converter</text><text x="791" y="371">04E7h</text>
+  </g>
+</g>
+</svg>

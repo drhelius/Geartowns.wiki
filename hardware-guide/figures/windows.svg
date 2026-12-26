@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="563" viewBox="0 0 1100 563" role="img">
+<title>The first megabyte    /    memory overlays</title>
+<rect width="1100" height="563" fill="#faf8f0"/>
+<rect width="10" height="563" fill="#007968"/>
+<text x="36" y="41" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" fill="#142f42">The first megabyte    /    memory overlays</text>
+<path d="M36 60 H1068" fill="none" stroke="#b4c6c6"/>
+<g transform="translate(40 72.00) scale(1.0625000)">
+<text x="109" y="37" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#142f42">First byte</text>
+<text x="350" y="37" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#142f42">Main RAM view</text>
+<text x="725" y="37" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#142f42">Alternate view</text>
+<text x="150" y="88" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="end" fill="#536877">00000h</text>
+<rect x="171" y="56" width="357" height="52" rx="3" fill="#e9eef3" stroke="none" stroke-width="2"/>
+<text x="350" y="88" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#142f42">RAM</text>
+<rect x="533" y="56" width="390" height="52" rx="3" fill="#e9eef3" stroke="none" stroke-width="2"/>
+<text x="728" y="88" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#142f42">Working memory</text>
+<text x="150" y="143" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="end" fill="#536877">C0000h</text>
+<rect x="171" y="111" width="357" height="52" rx="3" fill="#e9eef3" stroke="none" stroke-width="2"/>
+<text x="350" y="143" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#142f42">RAM</text>
+<rect x="533" y="111" width="390" height="52" rx="3" fill="#d7efe8" stroke="none" stroke-width="2"/>
+<text x="728" y="143" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#007968">Plane, text and control windows</text>
+<text x="150" y="198" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="end" fill="#536877">D0000h</text>
+<rect x="171" y="166" width="357" height="52" rx="3" fill="#e9eef3" stroke="none" stroke-width="2"/>
+<text x="350" y="198" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#142f42">RAM</text>
+<rect x="533" y="166" width="390" height="52" rx="3" fill="#d7efe8" stroke="none" stroke-width="2"/>
+<text x="728" y="198" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#007968">Dictionary and retained RAM if selected</text>
+<text x="150" y="253" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="end" fill="#536877">DA000h</text>
+<rect x="171" y="221" width="357" height="52" rx="3" fill="#e9eef3" stroke="none" stroke-width="2"/>
+<text x="350" y="253" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#142f42">RAM</text>
+<rect x="533" y="221" width="390" height="52" rx="3" fill="#d7efe8" stroke="none" stroke-width="2"/>
+<text x="728" y="253" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#007968">Unassigned area</text>
+<text x="150" y="308" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="end" fill="#536877">F0000h</text>
+<rect x="171" y="276" width="357" height="52" rx="3" fill="#e9eef3" stroke="none" stroke-width="2"/>
+<text x="350" y="308" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#142f42">RAM</text>
+<rect x="533" y="276" width="390" height="52" rx="3" fill="#e9eef3" stroke="none" stroke-width="2"/>
+<text x="728" y="308" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#142f42">Working memory</text>
+<text x="150" y="363" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="end" fill="#536877">F8000h</text>
+<rect x="171" y="331" width="357" height="52" rx="3" fill="#e9eef3" stroke="none" stroke-width="2"/>
+<text x="350" y="363" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#142f42">RAM</text>
+<rect x="533" y="331" width="390" height="52" rx="3" fill="#fde7d6" stroke="none" stroke-width="2"/>
+<text x="728" y="363" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#ac461d">Boot ROM</text>
+<text x="485" y="424" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#142f42">Teal area    0404h bit 7 = 0                Orange area    0480h bit 1 = 0</text>
+</g>
+</svg>

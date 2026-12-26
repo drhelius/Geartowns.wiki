@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="488" viewBox="0 0 1100 488" role="img">
+<title>Automatic sprite page exchange</title><desc>A long transfer to half zero spans two field boundaries. While busy, a sync has no effect. Completion frees the sequencer but half zero becomes visible only when the next transfer starts.</desc>
+<rect width="1100" height="488" fill="#faf8f0"/>
+<rect width="10" height="488" fill="#007968"/>
+<text x="36" y="41" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" fill="#142f42">Automatic sprite page exchange</text><text x="1067" y="41" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#536877">Time increases to the right</text>
+<path d="M36 60 H1068" fill="none" stroke="#b4c6c6"/>
+<g transform="translate(40 32.09) scale(1.1086957)">
+<g font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#142f42">
+
+
+    <g text-anchor="middle" font-size="17">
+      <text x="190" y="77">Start</text>
+      <text x="375" y="77">Still busy</text>
+      <text x="560" y="77">Start</text>
+      <text x="745" y="77">Start</text>
+    </g>
+    <path d="M190 85V342 M375 85V342 M560 85V342 M745 85V342" fill="none" stroke="#142f42" stroke-dasharray="4 5" opacity=".6"/>
+    <text x="26" y="121">VSYNC</text>
+    <text x="26" y="186">BUSY</text>
+    <text x="26" y="251">Drawing</text>
+    <text x="26" y="319">Displayed</text>
+    <g fill="none" stroke-width="4">
+      <path d="M156 131H190V99H209V131H375V99H394V131H560V99H579V131H745V99H764V131H895" stroke="#142f42"/>
+      <path d="M156 196H190V164H460V196H560V164H670V196H745V164H855V196H895" stroke="#ac461d"/>
+    </g>
+    <g fill="#ac461d">
+      <rect x="190" y="221" width="270" height="48" rx="4"/>
+      <rect x="560" y="221" width="110" height="48" rx="4"/>
+      <rect x="745" y="221" width="110" height="48" rx="4"/>
+    </g>
+    <g fill="#007968">
+      <rect x="190" y="289" width="368" height="48" rx="4"/>
+      <rect x="560" y="289" width="183" height="48" rx="4"/>
+      <rect x="745" y="289" width="150" height="48" rx="4"/>
+    </g>
+    <g fill="#fff" text-anchor="middle" font-weight="bold">
+      <text x="325" y="251">Half 0</text>
+      <text x="615" y="251">Half 1</text>
+      <text x="800" y="251">Half 0</text>
+      <text x="374" y="319">Half 1 for two fields</text>
+      <text x="652" y="319">Half 0</text>
+      <text x="820" y="319">Half 1</text>
+    </g>
+    <text x="26" y="373">The first list is longer than the next two. The sync pulses are widened for clarity.</text>
+  </g>
+</g>
+</svg>

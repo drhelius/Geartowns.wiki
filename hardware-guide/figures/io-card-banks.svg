@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="498" viewBox="0 0 1100 498" role="img">
+<title>Two ways to form a 26-bit card address</title><desc>On UX the port supplies the upper six bits above the 20-bit offset. On CX it supplies two bits above the 24-bit offset. The card byte at 01234567h is the same in each case.</desc>
+<rect width="1100" height="498" fill="#faf8f0"/>
+<rect width="10" height="498" fill="#007968"/>
+<text x="36" y="41" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" fill="#142f42">Two ways to form a 26-bit card address</text>
+<path d="M36 60 H1068" fill="none" stroke="#b4c6c6"/>
+<g transform="translate(40 72.00) scale(1.1333333)">
+<g font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#142f42">
+    <text x="34" y="34" font-size="21" font-weight="bold">UX · 1 MiB window</text>
+    <text x="34" y="67">25</text><text x="218" y="67" text-anchor="end">20</text>
+    <text x="231" y="67">19</text><text x="866" y="67" text-anchor="end">0</text>
+    <path d="M34 76h190v50H34z M34 239h62v50H34z" fill="#ac461d"/>
+    <path d="M228 76h638v50H228z M100 239h766v50H100z" fill="#007968"/>
+    <g fill="white" text-anchor="middle" font-weight="bold">
+      <text x="129" y="107">Bank 12h</text><text x="547" y="107">Window offset 34567h</text>
+      <text x="65" y="270">1</text><text x="483" y="270">Window offset 234567h</text>
+    </g>
+    <text x="34" y="155" fill="#ac461d">0490h bits 5–0</text><text x="228" y="155" fill="#007968">Low 20 address bits from D34567h</text>
+    <text x="34" y="198" font-size="21" font-weight="bold">CX · 16 MiB window</text>
+    <text x="34" y="230">25</text><text x="93" y="230" text-anchor="end">24</text>
+    <text x="104" y="230">23</text><text x="866" y="230" text-anchor="end">0</text>
+    <text x="34" y="318" fill="#ac461d">0490h bits 5–4</text><text x="228" y="318" fill="#007968">Low 24 address bits from C1234567h</text>
+    <text x="34" y="348" font-size="16">Both selections reach card offset 01234567h. The bit numbers above each bar refer to the card address.</text>
+  </g>
+</g>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="432" viewBox="0 0 1100 432" role="img">
+<title>One sector, two completions</title><desc>Data ready at zero, DMA starts at 0.2 milliseconds, read complete arrives at 0.9 milliseconds, and DMA ends at 4.1 milliseconds.</desc>
+<rect width="1100" height="432" fill="#faf8f0"/>
+<rect width="10" height="432" fill="#007968"/>
+<text x="36" y="41" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" fill="#142f42">One sector, two completions</text>
+<path d="M36 60 H1068" fill="none" stroke="#b4c6c6"/>
+<g transform="translate(40 31.20) scale(1.1333333)">
+<g stroke="#c4d2d9" stroke-width="1.5" stroke-dasharray="5 6" fill="none">
+    <path d="M153 104V283M313 104V283M473 104V283M633 104V283M793 104V283"/>
+  </g>
+  <g stroke="#142f42" stroke-width="2" fill="none">
+    <path d="M153 283H857M153 283V291M313 283V291M473 283V291M633 283V291M793 283V291"/>
+    <path d="M153 104V75M297 104V75"/>
+  </g>
+  <g fill="#ac461d"><circle cx="153" cy="104" r="7"/><circle cx="297" cy="104" r="7"/><circle cx="809" cy="230" r="7"/></g>
+  <rect x="185" y="144" width="624" height="53" rx="4" fill="#007968"/>
+  <path d="M809 197V231" stroke-width="2" stroke="#ac461d"/>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#142f42">
+
+    <text x="21" y="110">Packets</text><text x="21" y="177">Data bus</text><text x="21" y="236">IRQ9</text>
+    <text x="153" y="66" text-anchor="middle">22h · ready</text><text x="278" y="66">06h · read complete at 0.9 ms</text>
+    <text x="497" y="177" fill="white" text-anchor="middle" font-weight="bold">DMA copies 2,048 bytes to RAM</text>
+    <text x="185" y="135">Start at 0.2 ms</text>
+    <text x="790" y="237" text-anchor="end" fill="#ac461d">DMA end at 4.1 ms</text>
+    <g text-anchor="middle"><text x="153" y="316">0</text><text x="313" y="316">1</text><text x="473" y="316">2</text><text x="633" y="316">3</text><text x="793" y="316">4 ms</text></g>
+  </g>
+</g>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="437" viewBox="0 0 1100 437" role="img">
+<title>One parallel printer transfer</title>
+<rect width="1100" height="437" fill="#faf8f0"/>
+<rect width="10" height="437" fill="#007968"/>
+<text x="36" y="41" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" fill="#142f42">One parallel printer transfer</text>
+<path d="M36 60 H1068" fill="none" stroke="#b4c6c6"/>
+<g transform="translate(40 72.00) scale(1.0625000)">
+<text x="26" y="91" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#142f42">PD1–PD8</text>
+<text x="26" y="147" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#142f42">STROBE#</text>
+<text x="26" y="203" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#142f42">BUSY</text>
+<text x="26" y="259" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#142f42">ACK#</text>
+<text x="244" y="31" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#536877">Data valid</text>
+<path d="M244 48 V281" fill="none" stroke="#e9eef3" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="377" y="31" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#536877">Strobe</text>
+<path d="M377 48 V281" fill="none" stroke="#e9eef3" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="528" y="31" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#536877">Processing</text>
+<path d="M528 48 V281" fill="none" stroke="#e9eef3" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="754" y="31" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#536877">Accepted</text>
+<path d="M754 48 V281" fill="none" stroke="#e9eef3" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M167 86 H219 L242 65 H574 L597 86 H916 M219 86 L242 107 H574 L597 86" fill="none" stroke="#142f42" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="402" y="93" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#142f42">One byte</text>
+<path d="M167 122 H321 V151 H431 V122 H916" fill="none" stroke="#007968" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M167 207 H387 V178 H798 V207 H916" fill="none" stroke="#ac461d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M167 234 H715 V263 H790 V234 H916" fill="none" stroke="#007968" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="485" y="309" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#536877">The interval before acknowledgment varies with the printer.</text>
+</g>
+</svg>

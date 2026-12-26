@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="495" viewBox="0 0 1100 495" role="img">
+<title>Three views of one wave memory</title><desc>The CPU window can select bank 3. Wave addresses 2000 to 3FFF hexadecimal form interrupt region 1, made up of banks 2 and 3. A playback pointer can pass from bank 2 into bank 3 directly.</desc>
+<rect width="1100" height="495" fill="#faf8f0"/>
+<rect width="10" height="495" fill="#007968"/>
+<text x="36" y="41" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" fill="#142f42">Three views of one wave memory</text>
+<path d="M36 60 H1068" fill="none" stroke="#b4c6c6"/>
+<g transform="translate(40 72.00) scale(1.1333333)">
+<g stroke="#007968" stroke-width="2" fill="#d7efe8">
+    <rect x="30" y="126" width="840" height="62"/>
+    <path d="M170 126V188M310 126V188M450 126V188M590 126V188M730 126V188"/>
+    <path fill="none" d="M31 202V216H309V202M311 202V216H589V202M591 202V216H869V202"/>
+  </g>
+  <g stroke="#ac461d" stroke-width="2" fill="#fff3eb">
+    <rect x="450" y="126" width="140" height="62"/>
+    <rect x="420" y="19" width="200" height="49" rx="6"/>
+    <path fill="none" d="M420 68 450 126M620 68 590 126"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#142f42" text-anchor="middle">
+    <text x="520" y="50">CPU window · 4 KiB</text>
+    <text x="30" y="53" text-anchor="start" font-size="22" font-weight="bold">First 24 KiB of wave RAM</text>
+    <text x="30" y="108" text-anchor="start">0000h</text><text x="170" y="108">1000h</text><text x="310" y="108">2000h</text>
+    <text x="416" y="108" text-anchor="end">3000h</text><text x="624" y="108" text-anchor="start">4000h</text><text x="730" y="108">5000h</text><text x="870" y="108" text-anchor="end">6000h</text>
+    <g font-weight="bold">
+      <text x="100" y="163">Bank 0</text><text x="240" y="163">Bank 1</text><text x="380" y="163">Bank 2</text>
+      <text x="520" y="163" fill="#ac461d">Bank 3</text><text x="660" y="163">Bank 4</text><text x="800" y="163">Bank 5</text>
+    </g>
+    <text x="170" y="245">IRQ bit 0</text><text x="450" y="245">IRQ bit 1</text><text x="730" y="245">IRQ bit 2</text>
+    <text x="30" y="296" text-anchor="start">Playback address</text>
+    <text x="376" y="296">2FFFh</text><text x="524" y="296">3000h</text>
+    <text x="450" y="337" fill="#007968">Leaving bank 2 sets bit 1. Leaving bank 3 sets the same bit.</text>
+  </g>
+  <path d="M413 289H485M475 282 485 289 475 296" stroke="#142f42" fill="none" stroke-width="3"/>
+</g>
+</svg>

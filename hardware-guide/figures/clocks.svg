@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="481" viewBox="0 0 1100 481" role="img">
+<title>Three clocks, two time scales</title>
+<rect width="1100" height="481" fill="#faf8f0"/>
+<rect width="10" height="481" fill="#007968"/>
+<text x="36" y="41" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" fill="#142f42">Three clocks, two time scales</text>
+<path d="M36 60 H1068" fill="none" stroke="#b4c6c6"/>
+<g transform="translate(40 72.00) scale(1.0625000)">
+<text x="22" y="32" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#536877">ONE MICROSECOND</text>
+<text x="927" y="32" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="end" fill="#142f42">16 CPU clocks</text>
+<path d="M202 52 v68" fill="none" stroke="#e9eef3" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M247 52 v68" fill="none" stroke="#e9eef3" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M292 52 v68" fill="none" stroke="#e9eef3" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M337 52 v68" fill="none" stroke="#e9eef3" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M382 52 v68" fill="none" stroke="#e9eef3" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M427 52 v68" fill="none" stroke="#e9eef3" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M472 52 v68" fill="none" stroke="#e9eef3" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M517 52 v68" fill="none" stroke="#e9eef3" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M562 52 v68" fill="none" stroke="#e9eef3" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M607 52 v68" fill="none" stroke="#e9eef3" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M652 52 v68" fill="none" stroke="#e9eef3" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M697 52 v68" fill="none" stroke="#e9eef3" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M742 52 v68" fill="none" stroke="#e9eef3" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M787 52 v68" fill="none" stroke="#e9eef3" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M832 52 v68" fill="none" stroke="#e9eef3" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M877 52 v68" fill="none" stroke="#e9eef3" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M922 52 v68" fill="none" stroke="#e9eef3" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="24" y="93" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#142f42">16 MHz</text>
+<path d="M202 74 h22.5 V102 h22.5 V74 h22.5 V102 h22.5 V74 h22.5 V102 h22.5 V74 h22.5 V102 h22.5 V74 h22.5 V102 h22.5 V74 h22.5 V102 h22.5 V74 h22.5 V102 h22.5 V74 h22.5 V102 h22.5 V74 h22.5 V102 h22.5 V74 h22.5 V102 h22.5 V74 h22.5 V102 h22.5 V74 h22.5 V102 h22.5 V74 h22.5 V102 h22.5 V74 h22.5 V102 h22.5 V74 h22.5 V102 h22.5 V74 h22.5 V102 h22.5" fill="none" stroke="#142f42" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M22 139 H934" fill="none" stroke="#e9eef3" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="22" y="178" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#536877">39.0625 MICROSECONDS</text>
+<text x="927" y="178" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="end" fill="#142f42">625 CPU clocks</text>
+<path d="M202 199 v133" fill="none" stroke="#cfdae2" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M262 199 v133" fill="none" stroke="#cfdae2" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M322 199 v133" fill="none" stroke="#cfdae2" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M382 199 v133" fill="none" stroke="#cfdae2" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M442 199 v133" fill="none" stroke="#cfdae2" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M502 199 v133" fill="none" stroke="#cfdae2" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M562 199 v133" fill="none" stroke="#cfdae2" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M622 199 v133" fill="none" stroke="#cfdae2" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M682 199 v133" fill="none" stroke="#cfdae2" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M742 199 v133" fill="none" stroke="#cfdae2" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M802 199 v133" fill="none" stroke="#cfdae2" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M862 199 v133" fill="none" stroke="#cfdae2" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M922 199 v133" fill="none" stroke="#cfdae2" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="24" y="238" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#142f42">1.2288 MHz</text>
+<path d="M202 215 h7.5 V243 h7.5 V215 h7.5 V243 h7.5 V215 h7.5 V243 h7.5 V215 h7.5 V243 h7.5 V215 h7.5 V243 h7.5 V215 h7.5 V243 h7.5 V215 h7.5 V243 h7.5 V215 h7.5 V243 h7.5 V215 h7.5 V243 h7.5 V215 h7.5 V243 h7.5 V215 h7.5 V243 h7.5 V215 h7.5 V243 h7.5 V215 h7.5 V243 h7.5 V215 h7.5 V243 h7.5 V215 h7.5 V243 h7.5 V215 h7.5 V243 h7.5 V215 h7.5 V243 h7.5 V215 h7.5 V243 h7.5 V215 h7.5 V243 h7.5 V215 h7.5 V243 h7.5 V215 h7.5 V243 h7.5 V215 h7.5 V243 h7.5 V215 h7.5 V243 h7.5 V215 h7.5 V243 h7.5 V215 h7.5 V243 h7.5 V215 h7.5 V243 h7.5 V215 h7.5 V243 h7.5 V215 h7.5 V243 h7.5 V215 h7.5 V243 h7.5 V215 h7.5 V243 h7.5 V215 h7.5 V243 h7.5 V215 h7.5 V243 h7.5 V215 h7.5 V243 h7.5 V215 h7.5 V243 h7.5 V215 h7.5 V243 h7.5 V215 h7.5 V243 h7.5 V215 h7.5 V243 h7.5 V215 h7.5 V243 h7.5 V215 h7.5 V243 h7.5 V215 h7.5 V243 h7.5 V215 h7.5 V243 h7.5 V215 h7.5 V243 h7.5 V215 h7.5 V243 h7.5 V215 h7.5 V243 h7.5 V215 h7.5 V243 h7.5 V215 h7.5 V243 h7.5 V215 h7.5 V243 h7.5 V215 h7.5 V243 h7.5" fill="none" stroke="#007968" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="24" y="316" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#142f42">307.2 kHz</text>
+<path d="M202 291 h30 V319 h30 V291 h30 V319 h30 V291 h30 V319 h30 V291 h30 V319 h30 V291 h30 V319 h30 V291 h30 V319 h30 V291 h30 V319 h30 V291 h30 V319 h30 V291 h30 V319 h30 V291 h30 V319 h30 V291 h30 V319 h30 V291 h30 V319 h30" fill="none" stroke="#ac461d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+</svg>

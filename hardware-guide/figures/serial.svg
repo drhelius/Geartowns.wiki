@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="443" viewBox="0 0 1100 443" role="img">
+<title>Serial data    /    one character at 9,600 bit/s</title>
+<rect width="1100" height="443" fill="#faf8f0"/>
+<rect width="10" height="443" fill="#007968"/>
+<text x="36" y="41" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" fill="#142f42">Serial data    /    one character at 9,600 bit/s</text>
+<path d="M36 60 H1068" fill="none" stroke="#b4c6c6"/>
+<g transform="translate(40 72.00) scale(1.0625000)">
+<rect x="96" y="48" width="70" height="126" rx="0" fill="#e9eef3" stroke="white" stroke-width="2"/>
+<text x="131" y="35" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#142f42">Idle</text>
+<text x="131" y="158" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#536877">1</text>
+<rect x="166" y="48" width="70" height="126" rx="0" fill="#fde7d6" stroke="white" stroke-width="2"/>
+<text x="201" y="35" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#142f42">Start</text>
+<text x="201" y="158" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#536877">0</text>
+<path d="M201 196 v24" fill="none" stroke="#ac461d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="236" y="48" width="70" height="126" rx="0" fill="#d7efe8" stroke="white" stroke-width="2"/>
+<text x="271" y="35" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#142f42">D0</text>
+<text x="271" y="158" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#536877">1</text>
+<path d="M271 196 v24" fill="none" stroke="#ac461d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="306" y="48" width="70" height="126" rx="0" fill="#d7efe8" stroke="white" stroke-width="2"/>
+<text x="341" y="35" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#142f42">D1</text>
+<text x="341" y="158" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#536877">1</text>
+<path d="M341 196 v24" fill="none" stroke="#ac461d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="376" y="48" width="70" height="126" rx="0" fill="#d7efe8" stroke="white" stroke-width="2"/>
+<text x="411" y="35" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#142f42">D2</text>
+<text x="411" y="158" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#536877">0</text>
+<path d="M411 196 v24" fill="none" stroke="#ac461d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="446" y="48" width="70" height="126" rx="0" fill="#d7efe8" stroke="white" stroke-width="2"/>
+<text x="481" y="35" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#142f42">D3</text>
+<text x="481" y="158" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#536877">0</text>
+<path d="M481 196 v24" fill="none" stroke="#ac461d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="516" y="48" width="70" height="126" rx="0" fill="#d7efe8" stroke="white" stroke-width="2"/>
+<text x="551" y="35" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#142f42">D4</text>
+<text x="551" y="158" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#536877">1</text>
+<path d="M551 196 v24" fill="none" stroke="#ac461d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="586" y="48" width="70" height="126" rx="0" fill="#d7efe8" stroke="white" stroke-width="2"/>
+<text x="621" y="35" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#142f42">D5</text>
+<text x="621" y="158" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#536877">0</text>
+<path d="M621 196 v24" fill="none" stroke="#ac461d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="656" y="48" width="70" height="126" rx="0" fill="#d7efe8" stroke="white" stroke-width="2"/>
+<text x="691" y="35" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#142f42">D6</text>
+<text x="691" y="158" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#536877">1</text>
+<path d="M691 196 v24" fill="none" stroke="#ac461d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="726" y="48" width="70" height="126" rx="0" fill="#d7efe8" stroke="white" stroke-width="2"/>
+<text x="761" y="35" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#142f42">D7</text>
+<text x="761" y="158" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#536877">0</text>
+<path d="M761 196 v24" fill="none" stroke="#ac461d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="796" y="48" width="70" height="126" rx="0" fill="#fde7d6" stroke="white" stroke-width="2"/>
+<text x="831" y="35" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#142f42">Stop</text>
+<text x="831" y="158" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#536877">1</text>
+<path d="M831 196 v24" fill="none" stroke="#ac461d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="866" y="48" width="70" height="126" rx="0" fill="#e9eef3" stroke="white" stroke-width="2"/>
+<text x="901" y="35" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#142f42">Idle</text>
+<text x="901" y="158" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#536877">1</text>
+<path d="M96 70 h70 V114 h70 V70 h70 h70 V114 h70 h70 V70 h70 V114 h70 V70 h70 V114 h70 V70 h70 h70" fill="none" stroke="#142f42" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="28" y="78" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#142f42">1</text>
+<text x="28" y="121" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#142f42">0</text>
+<text x="28" y="214" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start" fill="#142f42">Sample</text>
+<path d="M166 242 v18 M166 251 H866 M866 242 v18" fill="none" stroke="#007968" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="516" y="298" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="middle" fill="#007968">Ten bit periods at 9,600 bit/s    ·    1.042 ms</text>
+</g>
+</svg>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="619" viewBox="0 0 1100 619" role="img">
+<title>Loading an 80 KiB program from CD</title>
+<rect width="1100" height="619" fill="#faf8f0"/>
+<rect width="10" height="619" fill="#007968"/>
+<text x="36" y="41" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" fill="#142f42">Loading an 80 KiB program from CD</text>
+<path d="M36 60 H1068" fill="none" stroke="#b4c6c6"/>
+<g transform="translate(40 72.00) scale(1.0625000)">
+<text x="171" y="36" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#142f42">Disc sectors</text>
+<text x="527" y="36" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#142f42">Physical RAM</text>
+<text x="815" y="36" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#142f42">First byte</text>
+<rect x="47" y="136" width="246" height="53" rx="9" fill="#d7efe8" stroke="#007968" stroke-width="2"/>
+<text x="170" y="170" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="middle" fill="#142f42">1–16</text>
+<path d="M302 163 L363 163" fill="none" stroke="#142f42" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M353.14342252721923 167.88342917662072 L363 163 L353.14342252721923 158.11657082337928" fill="none" stroke="#142f42" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="374" y="136" width="311" height="53" rx="9" fill="#d7efe8" stroke="#007968" stroke-width="2"/>
+<text x="529" y="170" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#142f42">32 KiB   ·   program entry</text>
+<text x="813" y="170" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#142f42">00080000h</text>
+<rect x="47" y="212" width="246" height="53" rx="9" fill="#d7efe8" stroke="#007968" stroke-width="2"/>
+<text x="170" y="246" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="middle" fill="#142f42">17–32</text>
+<path d="M302 239 L363 239" fill="none" stroke="#142f42" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M353.14342252721923 243.88342917662072 L363 239 L353.14342252721923 234.11657082337928" fill="none" stroke="#142f42" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="374" y="212" width="311" height="53" rx="9" fill="#d7efe8" stroke="#007968" stroke-width="2"/>
+<text x="529" y="246" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#142f42">32 KiB</text>
+<text x="813" y="246" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#142f42">00088000h</text>
+<rect x="47" y="288" width="246" height="53" rx="9" fill="#d7efe8" stroke="#007968" stroke-width="2"/>
+<text x="170" y="322" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="middle" fill="#142f42">33–40</text>
+<path d="M302 315 L363 315" fill="none" stroke="#142f42" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M353.14342252721923 319.8834291766207 L363 315 L353.14342252721923 310.1165708233793" fill="none" stroke="#142f42" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="374" y="288" width="311" height="53" rx="9" fill="#d7efe8" stroke="#007968" stroke-width="2"/>
+<text x="529" y="322" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#142f42">16 KiB</text>
+<text x="813" y="322" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#142f42">00090000h</text>
+<rect x="47" y="388" width="246" height="53" rx="9" fill="#fde7d6" stroke="#ac461d" stroke-width="2"/>
+<text x="170" y="422" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="middle" fill="#142f42">0</text>
+<path d="M302 415 L363 415" fill="none" stroke="#142f42" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M353.14342252721923 419.8834291766207 L363 415 L353.14342252721923 410.1165708233793" fill="none" stroke="#142f42" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="374" y="388" width="311" height="53" rx="9" fill="#fde7d6" stroke="#ac461d" stroke-width="2"/>
+<text x="529" y="422" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#142f42">2 KiB   ·   startup sector</text>
+<text x="813" y="422" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#142f42">000B0000h</text>
+<text x="529" y="110" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#536877">Stack starts at 0007FFF0h</text>
+<path d="M371 112 L371 68" fill="none" stroke="#142f42" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M375.8834291766207 77.85657747278077 L371 68 L366.1165708233793 77.85657747278077" fill="none" stroke="#142f42" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="812" y="364" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#536877">00094000h   ·   end</text>
+<path d="M373 358 H696" fill="none" stroke="#536877" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="483" y="480" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#142f42">Execution begins at 000B0004h and later jumps to 00080000h.</text>
+</g>
+</svg>

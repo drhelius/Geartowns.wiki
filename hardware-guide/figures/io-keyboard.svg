@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="448" viewBox="0 0 1100 448" role="img">
+<title>From a key switch to a character</title><desc>A switch closes one row and column. The keyboard scanner sends serial data to the interface. The processor reads bytes in response to IRQ1. One serial byte takes eleven bit times.</desc>
+<rect width="1100" height="448" fill="#faf8f0"/>
+<rect width="10" height="448" fill="#007968"/>
+<text x="36" y="41" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" fill="#142f42">From a key switch to a character</text>
+<path d="M36 60 H1068" fill="none" stroke="#b4c6c6"/>
+<g transform="translate(40 31.20) scale(1.1333333)">
+<g font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#142f42">
+
+    <g fill="none" stroke="#142f42" stroke-width="2">
+      <path d="M37 73h92 M37 97h92 M37 121h92 M55 57v82 M82 57v82 M109 57v82"/>
+      <path stroke="#ac461d" stroke-width="4" d="M37 97h45v42"/>
+      <path stroke="#007968" d="M146 98h44m-9-7 9 7-9 7 M362 98h167m-9-7 9 7-9 7 M699 98h46m-9-7 9 7-9 7"/>
+    </g>
+    <circle cx="82" cy="97" r="7" fill="#ac461d"/>
+    <path d="M195 60h161v76H195z M535 60h159v76H535z" fill="#007968"/>
+    <path d="M750 60h120v76H750z" fill="#142f42"/>
+    <g text-anchor="middle">
+      <text x="83" y="164">Matrix</text><text x="446" y="84">KSD</text>
+      <text x="446" y="125">9,600 bits/s</text><text x="723" y="83" font-size="16">IRQ1</text>
+      <g fill="white">
+        <text x="275" y="91">8049</text><text x="275" y="116">Scanner</text>
+        <text x="615" y="91">8042</text><text x="615" y="116">Interface</text>
+        <text x="810" y="91">CPU</text><text x="810" y="116">and BIOS</text>
+      </g>
+      <text x="615" y="164">Data at 0600h</text><text x="810" y="164">Buffer in RAM</text>
+    </g>
+    <text x="30" y="213" font-weight="bold">One serial frame · eleven bit times</text>
+    <path fill="#142f42" d="M30 230h76v54H30z M790 230h76v54h-76z"/>
+    <path fill="#007968" d="M106 230h608v54H106z"/>
+    <path fill="#ac461d" d="M714 230h76v54h-76z"/>
+    <path stroke="white" stroke-width="2" d="M106 230v54 M182 230v54 M258 230v54 M334 230v54 M410 230v54 M486 230v54 M562 230v54 M638 230v54 M714 230v54 M790 230v54"/>
+    <g fill="white" text-anchor="middle">
+      <text x="68" y="263">Start</text>
+      <text x="144" y="263">D0</text><text x="220" y="263">D1</text>
+      <text x="296" y="263">D2</text><text x="372" y="263">D3</text>
+      <text x="448" y="263">D4</text><text x="524" y="263">D5</text>
+      <text x="600" y="263">D6</text><text x="676" y="263">D7</text>
+      <text x="752" y="263">Parity</text><text x="828" y="263">Stop</text>
+    </g>
+    <text x="30" y="325">One bit takes 104.17 µs. A complete byte takes 1.146 ms on the wire.</text>
+  </g>
+</g>
+</svg>

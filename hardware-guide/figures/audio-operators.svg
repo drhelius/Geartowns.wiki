@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="473" viewBox="0 0 1100 473" role="img">
+<title>Two operators in series</title><desc>The first operator changes the phase of the second. Its envelope controls the amount of modulation. The second envelope controls the output amplitude.</desc>
+<rect width="1100" height="473" fill="#faf8f0"/>
+<rect width="10" height="473" fill="#007968"/>
+<text x="36" y="41" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" fill="#142f42">Two operators in series</text>
+<path d="M36 60 H1068" fill="none" stroke="#b4c6c6"/>
+<g transform="translate(40 72.00) scale(1.1333333)">
+<defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path fill="#142f42" d="M0 0 8 4 0 8Z"/></marker>
+  </defs>
+
+  <g fill="#d7efe8" stroke="#007968" stroke-width="2">
+    <rect x="28" y="65" width="171" height="56" rx="6"/><rect x="278" y="65" width="126" height="56" rx="6"/>
+    <rect x="28" y="240" width="171" height="56" rx="6"/><rect x="278" y="240" width="126" height="56" rx="6"/>
+    <circle cx="238" cy="268" r="20"/><circle cx="463" cy="93" r="20"/><circle cx="686" cy="268" r="20"/>
+  </g>
+  <g fill="#fff3eb" stroke="#ac461d" stroke-width="2">
+    <rect x="514" y="65" width="270" height="56" rx="6"/><rect x="551" y="143" width="270" height="56" rx="6"/>
+  </g>
+  <g fill="none" stroke="#142f42" stroke-width="2" marker-end="url(#arrow)">
+    <path d="M199 93H275"/><path d="M404 93H440"/><path d="M514 93H486"/>
+    <path d="M463 113V168H238V245"/><path d="M199 268H215"/><path d="M258 268H275"/>
+    <path d="M404 268H663"/><path d="M686 199V245"/><path d="M706 268H851"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#142f42" text-anchor="middle">
+    <g font-size="20" font-weight="bold" text-anchor="start" fill="#007968">
+      <text x="28" y="43">1   Modulator</text><text x="28" y="218">2   Carrier</text>
+    </g>
+    <text x="113" y="99">Phase counter</text><text x="113" y="274">Phase counter</text>
+    <text x="341" y="99">Sine</text><text x="341" y="274">Sine</text>
+    <g font-size="26"><text x="463" y="101">×</text><text x="686" y="276">×</text><text x="238" y="276">+</text></g>
+    <text x="649" y="87">Envelope 1</text><text x="649" y="109">Depth of modulation</text>
+    <text x="686" y="165">Envelope 2</text><text x="686" y="187">Output level</text>
+    <text x="339" y="155">Phase offset</text><text x="782" y="253">To mixer</text>
+  </g>
+</g>
+</svg>
