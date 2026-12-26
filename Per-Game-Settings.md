@@ -18,7 +18,7 @@ A setting you change for a game wins over the [Game Database](Game-Database). A 
 
 ## Which Settings Are Saved per Game
 
-- **Emulator → Machine**: Model, CPU Speed, Main RAM, FPU, Speed Mode and MIDI Card. See [Machine Settings](Machine-Settings).
+- **Emulator → Machine**: Model, CPU Speed, Main RAM, FPU, Speed Mode, MIDI Card and Prefetch Queue. See [Machine Settings](Machine-Settings).
 - **Input → FM Towns Ports**: the device in each port and its Keyboard Mode. See [Controllers and Mouse](Controllers-and-Mouse).
 - **Input → Host Gamepads** saves **Use As**, **Key Mapping**, **Move Mouse With**, **Speed** and **Dead Zone** for each gamepad. See [Using a Gamepad as a Keyboard and Mouse](Controllers-and-Mouse#using-a-gamepad-as-a-keyboard-and-mouse).
 - **Drives → CD-ROM → Read Speed**. See [CD-ROM](CD-ROM#read-speed).

@@ -93,7 +93,7 @@ Open **Quick Menu → Core Options**. To keep a setting for one game, use **Save
 | Action | Options |
 | --- | --- |
 | **Quick Menu → Restart** | Boot Device, Assign Drive Letters and Clock Start |
-| **Quick Menu → Close Content**, then load the content again | Floppy MultiDrive, Save Disk, Model, CPU Speed, Main RAM, FPU, Speed Mode, MIDI Card, IC Memory Card, IC Memory Card Size and CMOS |
+| **Quick Menu → Close Content**, then load the content again | Floppy MultiDrive, Save Disk, Model, CPU Speed, Main RAM, FPU, CPU Prefetch Queue, Speed Mode, MIDI Card, IC Memory Card, IC Memory Card Size and CMOS |
 | Insert a CD | Preload CD-ROM. For the current disc, resume the game, then eject and reinsert it in **Disc Control**. |
 
 ### Video
@@ -161,6 +161,7 @@ Both fast-forward options appear only when the frontend lets the core control fa
 | **CPU Speed (restart)** | **Auto** uses the model's clock or the game's database setting when **Model** is also **Auto**. Choose 16, 20, 25, 33, 40, 50, 66 or 100 MHz to override it. Other devices keep their timing. | Auto |
 | **Main RAM (restart)** | **Auto** uses the model's RAM or the game's database setting when **Model** is also **Auto**. Choose 1, 2, 4, 6, 8, 10, 12, 16, 20, 24, 26, 28, 32, 48, 64, 68, 96 or 100 MB. If the model doesn't offer that size, it uses the next larger size or its maximum. | Auto |
 | **FPU (restart)** | **Auto** keeps the original hardware, adding an FPU when **Model** is **Auto** and the database requests one. **None** leaves the socket empty. **80387 or 487SX** fits the appropriate coprocessor if there's a socket. Built-in FPUs stay active. | Auto |
+| **CPU Prefetch Queue (restart)** | **On** runs the instructions a game has just overwritten from the CPU's [prefetch queue](Machine-Settings#prefetch-queue), as real 386s and 486s do. **Off** is faster. Pentium models don't use it. | Off |
 | **Speed Mode (restart)** | **Compatible** uses the standard timing. **High Speed** reduces memory waits and enables the CPU cache and double-speed CD drive where available. **Auto** uses high speed when the database selects a 486 or later model and follows the CMOS setting otherwise. | Auto |
 
 #### Model choices

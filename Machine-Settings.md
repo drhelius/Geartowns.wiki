@@ -1,6 +1,6 @@
 The machine settings decide which FM Towns Geartowns emulates: the model, its CPU speed, its memory and its optional hardware. They are in **Emulator → Machine**.
 
-Most of the time you don't need to change them. Every setting starts on **Auto**. Auto uses the recommendations of the [Game Database](Game-Database) for the games it knows, and the model's defaults for the rest.
+Most of the time you don't need to change them. Nearly every setting starts on **Auto**. Auto uses the recommendations of the [Game Database](Game-Database) for the games it knows, and the model's defaults for the rest.
 
 ## The Machine Menu
 
@@ -16,7 +16,7 @@ Below that are the settings, described in the next sections.
 
 ## Applying Changes
 
-Model, CPU Speed, Main RAM, FPU, Speed Mode and MIDI Card take effect at the next reset or power on. The real hardware can't change while it runs, and neither can the emulated one.
+Model, CPU Speed, Main RAM, FPU, Speed Mode, MIDI Card and Prefetch Queue take effect at the next reset or power on. The real hardware can't change while it runs, and neither can the emulated one.
 
 While the machine runs, a pending change adds **Reset to Apply Changes** at the bottom of the menu. You can also use **Geartowns → Reset** or `Ctrl+Shift+R`.
 
@@ -76,6 +76,12 @@ Some software misbehaves in high-speed mode.
 ## MIDI Card
 
 MIDI is a way to send music as notes to a synthesizer. **MIDI Card** fits the FMT-402 MIDI card, which lets a game play MIDI music. On **Auto**, it is fitted only for the software the game database marks as needing it. The Marty has no slot for it. See [MIDI Music](Audio-and-MIDI#midi-music).
+
+## Prefetch Queue
+
+A 386 or a 486 reads the next instructions of a program ahead of time, into its **prefetch queue**. When a program overwrites one of those instructions, the CPU still runs the old one.
+
+**Prefetch Queue** emulates this, for software that relies on it. It is off by default, because it can slow down emulation. The Pentium models don't use this setting.
 
 ## Summary
 
@@ -149,8 +155,8 @@ The Model 1/2 and Marty system ROMs don't read these keys, so neither option wor
 
 ## Command Line
 
-The machine settings can also be set for one run from the [command line](Command-Line): `--model`, `--cpu-mhz`, `--ram`, `--fpu`, `--speed-mode`, `--midi-card` and `--boot-device`. They win over the saved and per-game settings, and they aren't saved.
+Most machine settings can also be set for one run from the [command line](Command-Line): `--model`, `--cpu-mhz`, `--ram`, `--fpu`, `--speed-mode`, `--midi-card` and `--boot-device`. They win over the saved and per-game settings, and they aren't saved.
 
 ## RetroArch
 
-After changing **Model (restart)**, **CPU Speed (restart)**, **Main RAM (restart)**, **FPU (restart)**, **Speed Mode (restart)** or **MIDI Card (restart)**, choose **Quick Menu → Close Content** and load the content again. For **Boot Device (restart)**, choose **Quick Menu → Restart**. See [Libretro Core](Libretro-Core#core-options).
+After changing **Model (restart)**, **CPU Speed (restart)**, **Main RAM (restart)**, **FPU (restart)**, **Speed Mode (restart)**, **MIDI Card (restart)** or **CPU Prefetch Queue (restart)**, choose **Quick Menu → Close Content** and load the content again. For **Boot Device (restart)**, choose **Quick Menu → Restart**. See [Libretro Core](Libretro-Core#core-options).

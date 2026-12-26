@@ -33,7 +33,7 @@ A floppy disk that a state brings back, and that no file of yours matches, shows
 
 A state only loads into a machine like the one that saved it:
 
-- The same model, CPU type, RAM size, FPU and MIDI card. The CPU speed can be different.
+- The same model, CPU type, RAM size, FPU, MIDI card and Prefetch Queue setting. The CPU speed can be different.
 - The same CD-ROM, if the state had one.
 - The same floppy disks, or empty drives. A state brings back its floppy disks into empty drives.
 - The same hard disks, on the same IDs and with the same sizes.

@@ -7,7 +7,7 @@ The FM Towns family used the Intel 80386 and the 486, including AMD's Am486. The
 The CPU core passes two published test suites:
 
 - [test386](https://github.com/barotto/test386.asm), a test program for the 80386 that exercises a wide range of instructions and how the CPU handles faults.
-- [SingleStepTests/80386](https://github.com/singlesteptests/80386), a large set of single-instruction tests recorded on a real 80386, in real mode.
+- [SingleStepTests/80386](https://github.com/singlesteptests/80386), a large set of single-instruction tests recorded on a real 80386, in real mode. Four of them need the [prefetch queue](Machine-Settings#prefetch-queue), which is off by default.
 
 ## Tests on Real Hardware
 
